@@ -438,6 +438,16 @@ const pressPapers = {
   difaa: ["Al-Difa‘", "الدفاع"],
   meraatalsherk: ["Mir’at al-Sharq", "مرآة الشرق"],
 };
+const pressUnspecified = [
+  ["difaa", "1938-11-22", "36"],
+  ["difaa", "1938-12-01", "57"],
+  ["difaa", "1947-11-06", "28"],
+  ["difaa", "1947-12-05", "32"],
+  ["difaa", "1948-02-26", "37"],
+  ["difaa", "1948-03-11", "44"],
+  ["difaa", "1948-04-14", "39"],
+  ["falastin", "1948-04-22", "33"],
+];
 function pressSource(paper, date, section) {
   return "https://www.nli.org.il/ar/newspapers/" + paper + "/" +
     date.replaceAll("-", "/") + "/01/article/" + section + "/";
@@ -453,6 +463,7 @@ function press() {
   const dateFormat = new Intl.DateTimeFormat(tr("en-GB", "ar-PS"), {
     dateStyle: "long", timeZone: "UTC",
   });
+  const unspecified = new Set(pressUnspecified.map(([paper, date, section]) => pressSource(paper, date, section)));
   const index = [...years].map(([year, entries], yearIndex) =>
     '<details class="works-group press-year"' + (yearIndex === 0 ? ' open' : '') +
     '><summary><span>' + number(year).replace(/[٬,]/g, "") +
@@ -466,7 +477,9 @@ function press() {
       return '<article class="work-row press-row"' +
         ' data-press-entry="' + esc(date + " " + pressPapers[paper].join(" ") + " " + kind) + '">' +
         '<p class="metadata"><time datetime="' + date + '">' +
-        esc(dateFormat.format(new Date(date))) + '</time> · ' + esc(label) + '</p>' +
+        esc(dateFormat.format(new Date(date))) + '</time> · ' + esc(label) +
+        (unspecified.has(source) ? tr(" · Role unclear", " · الدور غير واضح") : '') +
+        '</p>' +
         '<h3><a href="' + source + '" target="_blank" rel="noopener noreferrer">' + heading + '</a></h3>' +
         '<p class="annotation press-excerpt" lang="ar" dir="rtl">' + esc(excerpt) + '</p></article>';
     }).join("") + '</details>'
@@ -490,10 +503,12 @@ function press() {
     ) + '</p><div class="press-notes">' +
     '<h2>' + tr("Details still unclear", "تفاصيل ما زالت غير واضحة") + '</h2>' +
     '<ul><li>' + tr(
-      "Two 1947 schedule excerpts give Yahya’s name and time slot. His role and the programme titles are unclear.",
-      "يذكر مقتطفان من جداول ١٩٤٧ اسم يحيى وموعد ظهوره. ويظلّ دوره وعنوانا البرنامجين غير واضحين.",
-    ) + ' ' + external(pressSource("difaa", "1947-11-06", "28"), tr("6 November", "٦ تشرين الثاني")) +
-    ' · ' + external(pressSource("difaa", "1947-12-05", "32"), tr("5 December", "٥ كانون الأول")) +
+      "These schedule entries give Yahya’s name and time slot. The programme and his role remain unclear.",
+      "تذكر هذه الجداول اسم يحيى وموعد ظهوره. ويظلّ البرنامج ودوره فيه غير واضحين.",
+    ) + ' ' + pressUnspecified.map(([paper, date, section]) => external(
+      pressSource(paper, date, section),
+      dateFormat.format(new Date(date)),
+    )).join(' · ') +
     '</li><li>' + tr(
       "The 1939 Jaffa programme credits Yahya al-Lababidi’s setting of Ashwaq al-Hijaz. The catalogue also records a setting credited to Saudi. How the two settings are related remains unclear.",
       "ينسب برنامج حفلة يافا سنة ١٩٣٩ لحن «أشواق الحجاز» إلى يحيى اللبابيدي. ويورد فهرس الأعمال لحناً منسوباً إلى السعودي أيضاً. وتبقى الصلة بين اللحنين غير واضحة.",
