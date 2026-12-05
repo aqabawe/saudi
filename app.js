@@ -510,9 +510,10 @@ function press() {
       dateFormat.format(new Date(date)),
     )).join(' · ') +
     '</li><li>' + tr(
-      "The 1939 Jaffa programme credits Yahya al-Lababidi’s setting of Ashwaq al-Hijaz. The catalogue also records a setting credited to Saudi. How the two settings are related remains unclear.",
-      "ينسب برنامج حفلة يافا سنة ١٩٣٩ لحن «أشواق الحجاز» إلى يحيى اللبابيدي. ويورد فهرس الأعمال لحناً منسوباً إلى السعودي أيضاً. وتبقى الصلة بين اللحنين غير واضحة.",
+      "The Saudi family and Hussein Nazek’s catalogue credit Ashwaq al-Hijaz to Yahya Saudi. The printed 1939 Jaffa programme credits Saudi as singer and Yahya al-Lababidi as composer. An April 1936 correction shows that Mer’aat al-Sharq had mixed up the two names in an earlier singing credit.",
+      "تنسب عائلة السعودي وفهرس حسين نازك تلحين «أشواق الحجاز» إلى يحيى السعودي. ويذكر برنامج حفلة يافا المطبوع سنة ١٩٣٩ السعودي مغنّياً ويحيى اللبابيدي ملحّناً. ويُظهر تصويب نشرته «مرآة الشرق» في نيسان ١٩٣٦ أن الصحيفة خلطت بين الاسمين في خبر سابق عن الغناء.",
     ) + ' ' + external(pressSource("difaa", "1939-12-29", "14"), tr("Jaffa programme", "برنامج حفلة يافا")) +
+    ' · <a href="' + route("collection", { item: "meraat-1936" }) + '">' + tr("1936 correction", "تصويب ١٩٣٦") + '</a>' +
     '</li></ul></div><div id="press-index">' + index + '</div>' +
     '<p class="annotation">' + external(
       "https://jrayed.org/en/newspapers/terms-of-use",

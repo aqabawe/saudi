@@ -56,8 +56,8 @@
     {
       date:["29 December 1939","٢٩ كانون الأول ١٩٣٩"],
       title:["On the stage of Jaffa’s Al-Hamra Cinema","على مسرح سينما الحمراء بيافا"],
-      body:["Al-Difa‘ billed Yahya to sing Ashwaq al-Hijaz and Tango al-Layl with the Palestine Broadcasting Service ensemble. The programme credited him with composing Tango al-Layl and Yalli Radeit al-Bu‘ad, which Mari Akkawi was billed to sing. A report two days later confirms that Yahya performed at the concert.","أعلن برنامج الحفلة الذي نشرته «الدفاع» أن يحيى سيغنّي «أشواق الحجاز» و«تانغو الليل» مع فرقة الإذاعة الفلسطينية. ونسب إليه تلحين «تانغو الليل» وأغنية «ياللي رضيت البعاد» التي أُعلنت بصوت ماري عكّاوي. وأكّد خبر نُشر بعد يومين أن يحيى غنّى في الحفلة."],
-      sources:[source("Al-Difa‘ · concert programme","الدفاع · برنامج الحفلة","https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/"),source("Al-Difa‘ · concert report","الدفاع · خبر الحفلة","https://www.nli.org.il/ar/newspapers/difaa/1939/12/31/01/article/75/")]
+      body:["Al-Difa‘ billed Yahya to sing Ashwaq al-Hijaz and Tango al-Layl with the Palestine Broadcasting Service ensemble. The programme credited him with composing Tango al-Layl and Yalli Radeit al-Bu‘ad, which Mari Akkawi was billed to sing. Filastin’s report the next day identifies Ashwaq al-Hijaz as the piece Yahya sang.","أعلن برنامج الحفلة الذي نشرته «الدفاع» أن يحيى سيغنّي «أشواق الحجاز» و«تانغو الليل» مع فرقة الإذاعة الفلسطينية. ونسب إليه تلحين «تانغو الليل» وأغنية «ياللي رضيت البعاد» التي أُعلنت بصوت ماري عكّاوي. وفي اليوم التالي ذكرت «فلسطين» أن يحيى غنّى «أشواق الحجاز» في الحفلة."],
+      sources:[source("Al-Difa‘ · concert programme","الدفاع · برنامج الحفلة","https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/"),source("Filastin · concert report","فلسطين · خبر الحفلة","https://www.nli.org.il/ar/newspapers/falastin/1939/12/30/01/article/45/")]
     },
     {
       date:["4 January 1940","٤ كانون الثاني ١٩٤٠"],

@@ -122,18 +122,22 @@ window.mediaData = [
       "نُشر سنة ٢٠٢٠ · ٩ دقائق و٥٦ ثانية"
     ],
     "credit": [
-      "Yahya Saudi · Words by Ibrahim Tuqan",
-      "غناء يحيى السعودي · كلمات إبراهيم طوقان"
+      "Yahya Saudi · Voice and attributed composition · Words by Ibrahim Tuqan",
+      "غناء يحيى السعودي · التلحين منسوب إليه · كلمات إبراهيم طوقان"
     ],
     "text": [
-      "Baraa Alsayed credits Yahya as both singer and composer of this setting. Accounts of the 1940 pilgrimage broadcast credit Yahya al-Lababidi with setting the same poem. The date of this recording is unknown.",
-      "ينسب براء السيّد الغناء والتلحين في هذا التسجيل إلى السعودي. وتنسب روايات عن برنامج الحجّ سنة ١٩٤٠ تلحين القصيدة نفسها إلى يحيى اللبابيدي. أمّا تاريخ التسجيل فغير معلوم."
+      "Yahya Saudi sings Ibrahim Tuqan’s poem Ashwaq al-Hijaz. His family, Hussein Nazek’s catalogue and the uploader, Baraa Alsayed, credit Saudi with its composition. Printed programmes from 1939 and 1944 give Yahya al-Lababidi as composer and Saudi as singer. The date of this recording is unknown.",
+      "يغنّي يحيى السعودي قصيدة إبراهيم طوقان «أشواق الحجاز». وتنسب عائلته التلحين إليه، وكذلك فهرس حسين نازك وناشر التسجيل براء السيّد. وتذكر برامج منشورة في سنتي ١٩٣٩ و١٩٤٤ يحيى اللبابيدي ملحّناً والسعودي مغنّياً. وتاريخ هذا التسجيل غير معلوم."
     ],
     "source": "https://www.youtube.com/watch?v=YA0SZCQUF3s",
     "video": "YA0SZCQUF3s",
     "image": "video-YA0SZCQUF3s.jpg",
     "mediaFile": "bilad-al-hijaz.mp4",
-    "sourceCredit": "baraa alsayed"
+    "sourceCredit": "baraa alsayed",
+    "more": [
+      ["Hussein Nazek’s catalogue, p. 99", "فهرس حسين نازك، ص ٩٩", "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99"],
+      ["1944 broadcast listing", "جدول الإذاعة سنة ١٩٤٤", "https://www.nli.org.il/ar/newspapers/difaa/1944/05/26/01/article/50/"]
+    ]
   },
   {
     "id": "al-habib",

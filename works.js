@@ -653,12 +653,14 @@ window.worksData = [
           "أشواق الحجاز (بلاد الحجاز)"
         ],
         "detail": [
-          "Ibrahim Tuqan wrote the words. The December 1939 Al-Hamra Cinema programme credits Saudi as singer and Yahya al-Lababidi as composer for that performance. The circulating recording’s uploader and Nazek’s catalogue credit Saudi with a setting. The relationship between the settings remains unclear.",
-          "الأبيات لإبراهيم طوقان. ينسب برنامج حفلة سينما الحمراء في كانون الأول ١٩٣٩ الغناء إلى السعودي والتلحين إلى يحيى اللبابيدي في تلك الحفلة. وينسب ناشر التسجيل المتداول ونازك في فهرسه لحناً إلى السعودي. وتبقى الصلة بين اللحنين غير واضحة."
+          "Yahya Saudi sings Ibrahim Tuqan’s poem. The Saudi family and Hussein Nazek’s catalogue credit the composition to Saudi, as does the uploader of the surviving recording. Filastin reported that Saudi sang it at Al-Hamra Cinema in 1939. The Al-Difa‘ concert programme and a 1944 radio listing print Yahya al-Lababidi as composer and Saudi as singer.",
+          "يغنّي يحيى السعودي قصيدة إبراهيم طوقان. وتنسب عائلة السعودي التلحين إليه، كما يورده حسين نازك في فهرس ألحانه وينسب إليه ناشر التسجيل المتداول اللحن. وذكرت «فلسطين» أن السعودي غنّاه في سينما الحمراء سنة ١٩٣٩. ويَرِد اسم يحيى اللبابيدي ملحّناً والسعودي مغنّياً في برنامج الحفلة الذي نشرته «الدفاع» وفي جدول إذاعي من سنة ١٩٤٤."
         ],
         "sources": [
-          "https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/",
           "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99",
+          "https://www.nli.org.il/ar/newspapers/falastin/1939/12/30/01/article/45/",
+          "https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/",
+          "https://www.nli.org.il/ar/newspapers/difaa/1944/05/26/01/article/50/",
           "https://thaqafat.com/2023/06/106648",
           "https://www.youtube.com/watch?v=YA0SZCQUF3s"
         ],
