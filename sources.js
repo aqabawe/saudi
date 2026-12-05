@@ -254,6 +254,36 @@ window.sourceData = [
     "url": "https://arab-ency.com.sy/details/11518"
   },
   {
+    "kind": ["Biography", "سيرة"],
+    "title": ["Yahya Saudi · Encyclopedia of Palestinian Culture Before the Nakba", "يحيى السعودي · موسوعة الثقافة الفلسطينية قبل النكبة"],
+    "publisher": ["Palestinian Ministry of Culture · edited by Atef Abu Saif, 2022, p. 495", "وزارة الثقافة الفلسطينية · تحرير عاطف أبو سيف، ٢٠٢٢، ص ٤٩٥"],
+    "note": [
+      "The entry describes his schooling, oud studies, role at Jerusalem Radio, and work to revive the Theatre and Music Club. It gives 1966 as his year of death. The Arab Encyclopedia and AMAR give 1965.",
+      "يتناول المدخل دراسته وتعلّمه العود ودوره في إذاعة القدس وإسهامه في إحياء نادي التمثيل والموسيقى. ويؤرّخ وفاته بسنة ١٩٦٦. وتذكر الموسوعة العربية ومؤسسة أمار سنة ١٩٦٥."
+    ],
+    "url": "https://archive.org/details/PALESTINE2022/page/n494/mode/1up"
+  },
+  {
+    "kind": ["Encyclopedia", "موسوعة"],
+    "title": ["Jerusalem’s Theatre and Music Club", "نادي التمثيل والموسيقى في القدس"],
+    "publisher": ["Palestinian Ministry of Culture · Encyclopedia of Palestinian Culture Before the Nakba, 2022, p. 98", "وزارة الثقافة الفلسطينية · موسوعة الثقافة الفلسطينية قبل النكبة، ٢٠٢٢، ص ٩٨"],
+    "note": [
+      "Names Yahya among the members elected to the club’s governing committee at the Majestic Hotel after it reopened.",
+      "يذكر السعودي بين أعضاء الهيئة الإدارية الذين انتُخبوا في اجتماع بفندق ماجستيك بعد إعادة افتتاح النادي."
+    ],
+    "url": "https://archive.org/details/PALESTINE2022/page/n97/mode/1up"
+  },
+  {
+    "kind": ["Photograph", "صورة فوتوغرافية"],
+    "title": ["Laure Daccache and radio musicians, 1943", "لور دكاش وعازفو الإذاعة، ١٩٤٣"],
+    "publisher": ["Palestinian Ministry of Culture · Encyclopedia of Palestinian Culture Before the Nakba, 2022, p. 445", "وزارة الثقافة الفلسطينية · موسوعة الثقافة الفلسطينية قبل النكبة، ٢٠٢٢، ص ٤٤٥"],
+    "note": [
+      "The photograph caption identifies Yahya Saudi among the radio musicians pictured with Laure Daccache, Tawfiq Jawhariyya, Ruhi al-Khammash and Muhammad Abd al-Karim.",
+      "يعرّف تعليق الصورة بيحيى السعودي بين عازفي الإذاعة الذين ظهروا مع لور دكاش، إلى جانب توفيق جوهرية وروحي الخمّاش ومحمد عبد الكريم."
+    ],
+    "url": "https://archive.org/details/PALESTINE2022/page/n444/mode/1up"
+  },
+  {
     "kind": [
       "Biography",
       "سيرة"

@@ -36,6 +36,12 @@
       sources:[source("Mer’aat al-Sharq · front-page profile","مرآة الشرق · مقال الصفحة الأولى","https://www.nli.org.il/ar/newspapers/meraatalsherk/1930/12/13/01/article/3/")]
     },
     {
+      date:["After 1932","بعد ١٩٣٢"],
+      title:["Reviving Jerusalem’s Theatre and Music Club","إحياء نادي التمثيل والموسيقى في القدس"],
+      body:["Yahya helped revive Jerusalem’s Theatre and Music Club after it dissolved in 1932. According to the Encyclopedia of Palestinian Culture Before the Nakba, members met at the Majestic Hotel and elected Yahya to the club’s governing committee alongside Hashim al-Ja‘uni, Tawfiq Jawhariyya and other members.","أسهم يحيى في إحياء نادي التمثيل والموسيقى في القدس بعد حلّه سنة ١٩٣٢. وتذكر «موسوعة الثقافة الفلسطينية قبل النكبة» أنه انتُخب لعضوية الهيئة الإدارية في اجتماع بفندق ماجستيك، إلى جانب هاشم الجاعوني وتوفيق جوهرية وأعضاء آخرين."],
+      sources:[source("Encyclopedia of Palestinian Culture Before the Nakba · club entry, p. 98","موسوعة الثقافة الفلسطينية قبل النكبة · مدخل النادي، ص ٩٨","https://archive.org/details/PALESTINE2022/page/n97/mode/1up"),source("Encyclopedia · Yahya Saudi biography, p. 495","الموسوعة · ترجمة يحيى السعودي، ص ٤٩٥","https://archive.org/details/PALESTINE2022/page/n494/mode/1up")]
+    },
+    {
       date:["1933","١٩٣٣"],
       title:["Café and wedding performances in Jaffa","الغناء في المقهى وفي حفل زفاف بيافا"],
       body:["A June notice advertised Yahya for a Saturday evening at the National Café by the sea. The following week Filastin reported that he had sung there with his ensemble. In December the same newspaper described Yahya singing at the wedding of Khalil Hammami.","أعلنت جريدة «فلسطين» في حزيران أن يحيى سيحيي سهرة السبت في القهوة الوطنية على شاطئ بحر العجمي، ثم ذكرت بعد أيام أنه غنّى فيها مع جوقته. وفي كانون الأول وصفت الصحيفة غناءه في زفاف خليل حمامي."],
@@ -64,6 +70,12 @@
       title:["On the air at ten past seven","موعد الحفلة في السابعة وعشر دقائق"],
       body:["The newspaper Filastin printed the evening’s radio schedule. At 7:10, listeners could tune in for a performance by Yahya and the station’s Arabic music ensemble. The listing preserves an exact time when a household could turn the dial and expect to hear him.","نشرت جريدة «فلسطين» برنامج تلك الأمسية الإذاعية. وفي السابعة وعشر دقائق جاء موعد حفلة يحيى السعودي وفرقة الإذاعة العربية. هكذا حفظت لنا الصحيفة ساعةً بعينها كان بوسع أهل البيت أن يفتحوا المذياع فيها ليسمعوه."],
       sources:[source("Institute for Palestine Studies · reproduced schedule","مؤسسة الدراسات الفلسطينية · جدول البرامج","https://www.palquest.org/en/highlight/33461/palestine-radio-1936-1948"),source("Filastin · digitized newspaper issue","جريدة فلسطين · العدد المصوّر","https://www.nli.org.il/en/newspapers/falastin/1940/01/04/01")]
+    },
+    {
+      date:["1943","١٩٤٣"],
+      title:["In the studio with Laure Daccache","في الاستوديو مع لور دكاش"],
+      body:["A photograph reproduced by the Palestinian Ministry of Culture shows Laure Daccache at a studio microphone. The caption dates the photograph to 1943 and identifies Yahya among the musicians with her, alongside Tawfiq Jawhariyya, Ruhi al-Khammash and Muhammad Abd al-Karim.","تظهر لور دكاش أمام ميكروفون الاستوديو في صورة نشرتها وزارة الثقافة الفلسطينية. ويؤرّخ التعليق الصورة بسنة ١٩٤٣ ويذكر يحيى السعودي بين العازفين المرافقين لها، إلى جانب توفيق جوهرية وروحي الخمّاش ومحمد عبد الكريم."],
+      sources:[source("Encyclopedia of Palestinian Culture Before the Nakba · photograph, p. 445","موسوعة الثقافة الفلسطينية قبل النكبة · الصورة، ص ٤٤٥","https://archive.org/details/PALESTINE2022/page/n444/mode/1up")]
     },
     {
       date:["1944","١٩٤٤"],
