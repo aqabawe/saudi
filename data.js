@@ -234,6 +234,7 @@ window.baseItems = [
   {
     "id": "amar-portrait",
     "kind": "photo",
+    "image": "amar-yahya-al-saudi.jpg",
     "art": "type",
     "cover": [
       "AMAR",
@@ -252,8 +253,8 @@ window.baseItems = [
       "مؤسسة التوثيق والبحث في الموسيقى العربية"
     ],
     "text": [
-      "AMAR publishes a portrait with its bilingual artist entry. The entry documents Saudi’s Jerusalem education, oud playing, and appointment in Damascus. The portrait can be viewed on the foundation’s page.",
-      "تنشر أمار صورة للفنان مع ترجمته بالعربية والإنجليزية. وتوثّق دراسته في القدس وعزفه على العود وتعيينه في دمشق. يمكن مشاهدة الصورة على صفحة المؤسسة."
+      "AMAR publishes this portrait with its bilingual artist entry. The entry documents Saudi’s Jerusalem education, oud playing, and appointment in Damascus.",
+      "تنشر أمار هذه الصورة مع ترجمة الفنان بالعربية والإنجليزية. وتوثّق الترجمة دراسته في القدس وعزفه على العود وتعيينه في دمشق."
     ],
     "source": "https://www.amar-foundation.org/ar/artists/يحيى-السعودي/"
   },

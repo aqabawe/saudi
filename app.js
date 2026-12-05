@@ -67,7 +67,7 @@ const tr = (en, ar) => (language === "ar" ? ar : en);
 const t = (pair) => (pair ? pair[language === "ar" ? 1 : 0] : "");
 const number = (n) =>
   Number(n).toLocaleString(language === "ar" ? "ar-EG" : "en");
-const asset = (n) => siteRoot + "assets/" + encodeURIComponent(n);
+const asset = (...parts) => siteRoot + "assets/" + parts.map(encodeURIComponent).join("/");
 const external = (url, label, cls = "") =>
   '<a href="' +
   esc(url) +
@@ -483,12 +483,17 @@ function workLinks(x) {
   return x.sources
     .map((url) => {
       const domain = new URL(url).hostname;
+      const recording = all.find((item) => item.source === url && item.mediaFile);
       const label = aliases[domain] ||
         aliases[domain.replace(/^www\./, "")] || [
           domain.replace(/^www\./, ""),
           domain.replace(/^www\./, ""),
         ];
-      return external(url, t(label));
+      const playHere = recording
+        ? '<a href="' + route("collection", { item: recording.id }) + '">' +
+          tr("Play in the archive", "استمع في الأرشيف") + "</a>"
+        : "";
+      return playHere + external(url, t(label));
     })
     .join("");
 }
@@ -601,8 +606,18 @@ function renderItem(dlg, x) {
       ? tr("Video recording", "تسجيل مصوّر")
       : t(kindNames[x.kind]);
   const el = document.getElementById("dialog-content");
+  const mediaURL = x.mediaFile ? asset("media", x.mediaFile) : "";
+  const isVideo = x.mediaFile?.endsWith(".mp4");
+  const mediaTitle = esc(t(x.title));
   let media = x.image ? '<div class="viewer">' + cover(x, true) + "</div>" : "";
-  if (x.video)
+  if (isVideo) {
+    media = '<div class="player"><video controls playsinline preload="none" aria-label="' +
+      mediaTitle + '" src="' + mediaURL + '"' +
+      (x.image ? ' poster="' + asset(x.image) + '"' : "") + '></video></div>';
+  } else if (mediaURL) {
+    media += '<audio class="archive-audio" controls preload="none" aria-label="' +
+      mediaTitle + '" src="' + mediaURL + '"></audio>';
+  } else if (x.video) {
     media =
       '<div class="player" id="player">' +
       (x.image
@@ -612,6 +627,7 @@ function renderItem(dlg, x) {
       icon("play") +
       tr("Play recording", "شغّل التسجيل") +
       "</button></div>";
+  }
   if (x.id === "radio-ensemble")
     media +=
       '<div class="zoom-switch" role="group" aria-label="' +
@@ -639,12 +655,16 @@ function renderItem(dlg, x) {
     "</button></div>" +
     media +
     '<h2 id="item-title">' +
-    esc(t(x.title)) +
+    mediaTitle +
     '</h2><p class="credit">' +
     esc(t(x.credit)) +
     '</p><p class="annotation">' +
     esc(t(x.text)) +
     '</p><div class="buttons">' +
+    (mediaURL
+      ? '<a class="btn" href="' + mediaURL + '" download>' +
+        icon("down") + tr("Download recording", "نزّل التسجيل") + "</a>"
+      : "") +
     (x.download
       ? '<a class="btn" href="' + asset(x.download) + '" download>' +
         icon("down") +
@@ -653,6 +673,9 @@ function renderItem(dlg, x) {
       : "") +
     external(x.source, sourceLabel, "btn ghost") +
     "</div>" +
+    (x.sourceCredit
+      ? '<p class="tally extra">' + tr("Source upload by ", "الرفع الأصلي بواسطة ") + esc(x.sourceCredit) + "</p>"
+      : "") +
     (x.more
       ? '<div class="refrow extra">' +
         x.more.map((s) => external(s[2], t(s))).join("") +

@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createContext, runInContext } from "node:vm";
@@ -56,6 +56,17 @@ for (const script of scripts) {
   runInContext(source, context, { filename: script });
 }
 const { esc, pagePath, renderDocument } = runInContext("({ esc, pagePath, renderDocument })", context);
+
+for (const { mediaFile } of context.window.mediaData) {
+  if (!mediaFile) continue;
+  if (!/^[a-z0-9-]+\.(mp3|mp4)$/.test(mediaFile)) {
+    throw new Error(`Invalid media filename: ${mediaFile}`);
+  }
+  const file = await stat(join(root, "assets", "media", mediaFile));
+  if (!file.isFile() || file.size === 0 || file.size > 100 * 1024 * 1024) {
+    throw new Error(`Media must be a nonempty file of at most 100 MiB: ${mediaFile}`);
+  }
+}
 
 function pageURL(page, language) {
   return `${origin}/${pagePath(page, language)}`;

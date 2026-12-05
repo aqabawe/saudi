@@ -21,7 +21,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=P8kDHYDv7BA",
     "video": "P8kDHYDv7BA",
-    "image": "video-P8kDHYDv7BA.jpg"
+    "image": "video-P8kDHYDv7BA.jpg",
+    "mediaFile": "taraddud.mp4",
+    "sourceCredit": "Qattan Foundation"
   },
   {
     "id": "ya-fuadi",
@@ -45,7 +47,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=wGe3GOVXZqA",
     "video": "wGe3GOVXZqA",
-    "image": "video-wGe3GOVXZqA.jpg"
+    "image": "video-wGe3GOVXZqA.jpg",
+    "mediaFile": "ya-fuadi.mp4",
+    "sourceCredit": "baraa alsayed"
   },
   {
     "id": "dawam-al-hal",
@@ -71,7 +75,9 @@ window.mediaData = [
     "video": "nOkKt2ig-iY",
     "art": "shellac",
     "image": "disc-transfer.jpg",
-    "ref": "B 090866"
+    "ref": "B 090866",
+    "mediaFile": "dawam-al-hal.mp4",
+    "sourceCredit": "baraa alsayed"
   },
   {
     "id": "bilad-al-hijaz",
@@ -95,7 +101,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=YA0SZCQUF3s",
     "video": "YA0SZCQUF3s",
-    "image": "video-YA0SZCQUF3s.jpg"
+    "image": "video-YA0SZCQUF3s.jpg",
+    "mediaFile": "bilad-al-hijaz.mp4",
+    "sourceCredit": "baraa alsayed"
   },
   {
     "id": "al-habib",
@@ -117,7 +125,8 @@ window.mediaData = [
       "A dawr sung by Yahya in the Al-Fann collection. The catalogue gives the running time but does not identify the original recording session.",
       "دورٌ بصوت يحيى في مجموعة «الفنّ». يورد الفهرس مدة التسجيل ولا يذكر متى جرت جلسة التسجيل الأصلية."
     ],
-    "source": "https://www.al-fann.net/en/tracks/156451-dour-al-habib-lel-hajr-meyel-yehya-saoudi"
+    "source": "https://www.al-fann.net/en/tracks/156451-dour-al-habib-lel-hajr-meyel-yehya-saoudi",
+    "mediaFile": "al-habib.mp3"
   },
   {
     "id": "sallamt-ruhak",
@@ -139,7 +148,8 @@ window.mediaData = [
       "An undated performance catalogued as a dawr. It is a separate track from Ya Fu’adi Leh Beta‘shaq.",
       "يسجّل الفهرس هذا العمل بوصفه دوراً بصوت يحيى. وله تسجيل مستقل عن دور «يا فؤادي ليه بتعشق»."
     ],
-    "source": "https://www.al-fann.net/en/tracks/156452-dour-salamt-rouhak-ya-fouady-yehya-saoudi"
+    "source": "https://www.al-fann.net/en/tracks/156452-dour-salamt-rouhak-ya-fouady-yehya-saoudi",
+    "mediaFile": "sallamt-ruhak.mp3"
   },
   {
     "id": "asl-al-gharam",
@@ -161,7 +171,8 @@ window.mediaData = [
       "The Al-Fann catalogue preserves a nine-minute performance under Yahya’s name. The original session date and backing musicians are unlisted.",
       "يتيح فهرس «الفنّ» سماع هذا التسجيل باسم يحيى السعودي، ولا يذكر تاريخ الجلسة أو أسماء العازفين المشاركين فيها."
     ],
-    "source": "https://www.al-fann.net/en/tracks/156453-asl-al-gharam-nadhra-yehya-saoudi"
+    "source": "https://www.al-fann.net/en/tracks/156453-asl-al-gharam-nadhra-yehya-saoudi",
+    "mediaFile": "asl-al-gharam.mp3"
   },
   {
     "id": "lak-ya-zaman",
@@ -183,7 +194,8 @@ window.mediaData = [
       "A mawwal, the vocal improvisation form in Arab music. Al-Fann lists it separately from the longer dawr performances in Yahya’s catalogue.",
       "موّال بصوت يحيى، والموّال من قوالب الارتجال الغنائي العربي. يفرده موقع «الفنّ» بتسجيل مستقل إلى جانب الأدوار الأطول في فهرسه."
     ],
-    "source": "https://www.al-fann.net/en/tracks/156454-mawal-lak-ya-zaman-al-ajab-yehya-saoudi"
+    "source": "https://www.al-fann.net/en/tracks/156454-mawal-lak-ya-zaman-al-ajab-yehya-saoudi",
+    "mediaFile": "lak-ya-zaman.mp3"
   },
   {
     "id": "nina-hati",
@@ -207,7 +219,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=LFwpdKAEeXU",
     "video": "LFwpdKAEeXU",
-    "image": "video-LFwpdKAEeXU.jpg"
+    "image": "video-LFwpdKAEeXU.jpg",
+    "mediaFile": "nina-hati.mp4",
+    "sourceCredit": "Samer Sahlieh Music"
   },
   {
     "id": "hat-isqiniha-haffar",
@@ -229,7 +243,8 @@ window.mediaData = [
       "MaqamWorld presents Hassan al-Haffar singing this muwashshah as an example of Maqam Nahawand. Find “Hat Isqiniha” among the listening examples on its page.",
       "يقدّم «عالم المقامات» هذا المقتطف بصوت حسن الحفّار مثالاً على مقام النهاوند. يرد الموشّح بين الأمثلة الصوتية في صفحة المقام."
     ],
-    "source": "https://www.maqamworld.com/en/maqam/nahawand.php"
+    "source": "https://www.maqamworld.com/en/maqam/nahawand.php",
+    "mediaFile": "hat-isqiniha-haffar.mp3"
   },
   {
     "id": "ya-zalimi",
@@ -253,7 +268,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=gMPh2p_Q0b0",
     "video": "gMPh2p_Q0b0",
-    "image": "video-gMPh2p_Q0b0.jpg"
+    "image": "video-gMPh2p_Q0b0.jpg",
+    "mediaFile": "ya-zalimi.mp4",
+    "sourceCredit": "baraa alsayed"
   },
   {
     "id": "inna-qalbi",
@@ -277,7 +294,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=0xLSzLhqATc",
     "video": "0xLSzLhqATc",
-    "image": "video-0xLSzLhqATc.jpg"
+    "image": "video-0xLSzLhqATc.jpg",
+    "mediaFile": "inna-qalbi.mp4",
+    "sourceCredit": "baraa alsayed"
   },
   {
     "id": "ibnat-al-majd",
@@ -299,7 +318,8 @@ window.mediaData = [
       "Issa Mitri’s upload identifies this as a Damascus Radio performance by Mary Gebran, with words by Yusuf al-Khatib and music by Yahya.",
       "يعرّف عيسى متري بهذا التسجيل على أنه أداء لماري جبران في إذاعة دمشق، من كلمات يوسف الخطيب وألحان يحيى السعودي."
     ],
-    "source": "https://www.esm3.com/song-170392.html"
+    "source": "https://www.esm3.com/song-170392.html",
+    "mediaFile": "ibnat-al-majd.mp3"
   },
   {
     "id": "anshidi-bahri",
@@ -323,7 +343,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=ziVdVMWdqM4",
     "video": "ziVdVMWdqM4",
-    "image": "video-ziVdVMWdqM4.jpg"
+    "image": "video-ziVdVMWdqM4.jpg",
+    "mediaFile": "anshidi-bahri.mp4",
+    "sourceCredit": "نشيد عتيق Old Nashid"
   },
   {
     "id": "anshidi-ensemble",
@@ -347,7 +369,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=FfIp70LnZno",
     "video": "FfIp70LnZno",
-    "image": "video-FfIp70LnZno.jpg"
+    "image": "video-FfIp70LnZno.jpg",
+    "mediaFile": "anshidi-ensemble.mp4",
+    "sourceCredit": "Ramzi Aburedwan"
   },
   {
     "id": "baghdad",
@@ -371,7 +395,9 @@ window.mediaData = [
     ],
     "source": "https://www.youtube.com/watch?v=niITSOJ38O0",
     "video": "niITSOJ38O0",
-    "image": "video-niITSOJ38O0.jpg"
+    "image": "video-niITSOJ38O0.jpg",
+    "mediaFile": "baghdad.mp4",
+    "sourceCredit": "musical arts department"
   },
   {
     "id": "ya-shadi-excerpt",
@@ -402,6 +428,8 @@ window.mediaData = [
         "https://arab-ency.com.sy/details/11518"
       ]
     ],
-    "image": "video-YS_12zph9U4.jpg"
+    "image": "video-YS_12zph9U4.jpg",
+    "mediaFile": "ya-shadi-excerpt.mp4",
+    "sourceCredit": "Tuberupdate"
   }
 ];
