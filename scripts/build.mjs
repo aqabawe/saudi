@@ -26,6 +26,13 @@ const pages = {
       "تصفّح تسجيلات يحيى السعودي ونوتاته وصوره وبرامج الإذاعة في القدس ودمشق، مع توثيق المقتنيات وروابط مصادرها الأصلية.",
     ],
   },
+  press: {
+    title: ["Yahya Saudi in the Newspapers, 1930–1948", "يحيى السعودي في الصحافة، ١٩٣٠–١٩٤٨"],
+    description: [
+      "Browse dated Palestinian newspaper sources for Yahya Saudi’s early concerts, Jerusalem Radio broadcasts and composition credits.",
+      "تصفّح المصادر الصحفية الفلسطينية عن حفلات يحيى السعودي الأولى، وبرامجه في إذاعة القدس، والأعمال التي لحّنها.",
+    ],
+  },
   life: {
     title: ["Yahya Saudi Biography · From Jerusalem to Damascus", "سيرة يحيى أسعد السعودي · من القدس إلى دمشق"],
     description: [
@@ -51,6 +58,7 @@ const pages = {
 
 const scripts = ["data.js", "media.js", "life.js", "works.js", "sources.js", "app.js"];
 const context = createContext({ window: {}, URL, URLSearchParams });
+context.window.pressData = JSON.parse(await readFile(join(root, "press-index.json"), "utf8"));
 for (const script of scripts) {
   const source = await readFile(join(root, script), "utf8");
   runInContext(source, context, { filename: script });

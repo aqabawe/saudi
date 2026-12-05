@@ -24,10 +24,22 @@
       sources:[source("Al-Ma‘rifa · Sayed Ali Ismail, pp. 127, 131", "المعرفة · سيد علي إسماعيل، ص ١٢٧ و١٣١", "https://syrbook.gov.sy/wp-content/uploads/2023/08/Book714-715.pdf#page=127"),source("Filastin · 8 August 1929 issue","جريدة فلسطين · عدد ٨ آب ١٩٢٩","https://www.nli.org.il/en/newspapers/falastin/1929/08/08/01/")]
     },
     {
+      date:["November 1930 to February 1931","تشرين الثاني ١٩٣٠ إلى شباط ١٩٣١"],
+      title:["Singing between the acts","الغناء بين فصول المسرحية"],
+      body:["Filastin reports that Yahya performed poems between the acts of a play called The Thieves of the Cave. A second theatre notice describes him singing between acts and calls him the Nightingale of Palestine.","ذكرت جريدة «فلسطين» أن يحيى ألقى قصائد بين فصول مسرحية «لصوص الكهف». وفي خبر مسرحي آخر وصفته بـ«بلبل فلسطين» وذكرت أنه أطرب الجمهور بين فصول العرض."],
+      sources:[source("Filastin · 6 November 1930","فلسطين · ٦ تشرين الثاني ١٩٣٠","https://www.nli.org.il/ar/newspapers/falastin/1930/11/06/01/article/57/"),source("Filastin · 22 February 1931","فلسطين · ٢٢ شباط ١٩٣١","https://www.nli.org.il/ar/newspapers/falastin/1931/02/22/01/article/11/")]
+    },
+    {
       date:["13 December 1930","١٣ كانون الأول ١٩٣٠"],
       title:["A young singer in the Jerusalem press","مطرب شاب في الصحافة المقدسية"],
       body:["Mer’aat al-Sharq put Yahya on its front page in the arts column. The profile describes a young singer already sought out by other musicians and singles out the adwar and Andalusian muwashshahat for which he had become known.","أفردت «مرآة الشرق» ليحيى مقالاً في صفحتها الأولى ضمن عمود «في عالم الفن». ووصفته بأنه مطرب شاب يرجع إليه أهل الموسيقى، وقد اشتهر بينهم بأدواره وموشحاته الأندلسية."],
       sources:[source("Mer’aat al-Sharq · front-page profile","مرآة الشرق · مقال الصفحة الأولى","https://www.nli.org.il/ar/newspapers/meraatalsherk/1930/12/13/01/article/3/")]
+    },
+    {
+      date:["1933","١٩٣٣"],
+      title:["Café and wedding performances in Jaffa","الغناء في المقهى وفي حفل زفاف بيافا"],
+      body:["A June notice advertised Yahya for a Saturday evening at the National Café by the sea. The following week Filastin reported that he had sung there with his ensemble. In December the same newspaper described Yahya singing at the wedding of Khalil Hammami.","أعلنت جريدة «فلسطين» في حزيران أن يحيى سيحيي سهرة السبت في القهوة الوطنية على شاطئ بحر العجمي، ثم ذكرت بعد أيام أنه غنّى فيها مع جوقته. وفي كانون الأول وصفت الصحيفة غناءه في زفاف خليل حمامي."],
+      sources:[source("Filastin · café announcement","فلسطين · إعلان حفلة القهوة الوطنية","https://www.nli.org.il/ar/newspapers/falastin/1933/06/16/01/article/35/"),source("Filastin · café report","فلسطين · خبر حفلة القهوة الوطنية","https://www.nli.org.il/ar/newspapers/falastin/1933/06/22/01/article/45/"),source("Filastin · wedding notice","فلسطين · خبر الزفاف","https://www.nli.org.il/ar/newspapers/falastin/1933/12/05/01/article/56/")]
     },
     {
       date:["1936","١٩٣٦"],
@@ -42,6 +54,12 @@
       sources:[source("Egyptian Radio Magazine · reproduced in figure 6", "مجلة الراديو المصري · الإعلان في الشكل ٦", "https://doi.org/10.1080/0377919X.2024.2393046")]
     },
     {
+      date:["29 December 1939","٢٩ كانون الأول ١٩٣٩"],
+      title:["On the stage of Jaffa’s Al-Hamra Cinema","على مسرح سينما الحمراء بيافا"],
+      body:["Al-Difa‘ billed Yahya to sing Ashwaq al-Hijaz and Tango al-Layl with the Palestine Broadcasting Service ensemble. The programme credited him with composing Tango al-Layl and Yalli Radeit al-Bu‘ad, which Mari Akkawi was billed to sing. A report two days later confirms that Yahya performed at the concert.","أعلن برنامج الحفلة الذي نشرته «الدفاع» أن يحيى سيغنّي «أشواق الحجاز» و«تانغو الليل» مع فرقة الإذاعة الفلسطينية. ونسب إليه تلحين «تانغو الليل» وأغنية «ياللي رضيت البعاد» التي أُعلنت بصوت ماري عكّاوي. وأكّد خبر نُشر بعد يومين أن يحيى غنّى في الحفلة."],
+      sources:[source("Al-Difa‘ · concert programme","الدفاع · برنامج الحفلة","https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/"),source("Al-Difa‘ · concert report","الدفاع · خبر الحفلة","https://www.nli.org.il/ar/newspapers/difaa/1939/12/31/01/article/75/")]
+    },
+    {
       date:["4 January 1940","٤ كانون الثاني ١٩٤٠"],
       title:["On the air at ten past seven","موعد الحفلة في السابعة وعشر دقائق"],
       body:["The newspaper Filastin printed the evening’s radio schedule. At 7:10, listeners could tune in for a performance by Yahya and the station’s Arabic music ensemble. The listing preserves an exact time when a household could turn the dial and expect to hear him.","نشرت جريدة «فلسطين» برنامج تلك الأمسية الإذاعية. وفي السابعة وعشر دقائق جاء موعد حفلة يحيى السعودي وفرقة الإذاعة العربية. هكذا حفظت لنا الصحيفة ساعةً بعينها كان بوسع أهل البيت أن يفتحوا المذياع فيها ليسمعوه."],
@@ -52,6 +70,12 @@
       title:["A weekly slot for a folk singer","ربع ساعة أسبوعية لمغنٍّ شعبي"],
       body:["The Palestinian folk poet Ahmad Aziz recalled meeting Yahya when the station invited him to sing in 1944. Aziz offered to sing all week. Yahya offered four Palestine pounds for a quarter-hour each week, explaining that the station had other singers to make room for. Poet Izz al-Din al-Manasra recorded this memory in interviews with Aziz in 1982.","روى الشاعر الشعبي أحمد عزيز أنه التقى يحيى عندما دعته الإذاعة للغناء سنة ١٩٤٤. قال عزيز إنه يستطيع الغناء من الجمعة إلى الجمعة، فعرض عليه يحيى أربع ليرات فلسطينية لقاء ربع ساعة في الأسبوع، فهناك مطربون آخرون لهم نصيبهم من وقت الإذاعة. حفظ عز الدين المناصرة هذه الذكرى في مقابلات أجراها مع عزيز عام ١٩٨٢."],
       sources:[source("Ahmad Aziz’s account · Al-Jafra interviews","رواية أحمد عزيز · حوارات الجفرا","https://ajalia.com/article/49")]
+    },
+    {
+      date:["24 December 1944","٢٤ كانون الأول ١٩٤٤"],
+      title:["Organising for Arab musicians in Jerusalem","تأسيس نقابة للموسيقيين العرب في القدس"],
+      body:["Al-Difa‘ reported the formation of an Arab musicians’ union in Jerusalem. It named Yahya on the preparatory committee and reported that Arab programme supervisor Azmi al-Nashashibi had been chosen as honorary president.","أوردت «الدفاع» خبر تأسيس نقابة للموسيقيين العرب في القدس، وذكرت يحيى ضمن اللجنة التحضيرية، واختيار عزمي النشاشيبي، مراقب البرامج العربية، رئيساً فخرياً لها."],
+      sources:[source("Al-Difa‘ · notice of the musicians’ union","الدفاع · خبر نقابة الموسيقيين","https://www.nli.org.il/ar/newspapers/difaa/1944/12/24/01/article/27/")]
     },
     {
       date:["28 August 1946","٢٨ آب ١٩٤٦"],

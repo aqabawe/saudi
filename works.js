@@ -210,6 +210,54 @@ window.worksData = [
     ],
     "entries": [
       {
+        "title": ["Tango al-Layl", "تانغو الليل"],
+        "detail": [
+          "The programme for the Al-Hamra Cinema concert in Jaffa on 29 December 1939 lists Yahya as singer and composer, with words by Muhammad Isma‘il.",
+          "ينسب برنامج حفلة سينما الحمراء بيافا يوم ٢٩ كانون الأول ١٩٣٩ الغناء والتلحين إلى يحيى السعودي، والكلمات إلى محمد إسماعيل."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/"]
+      },
+      {
+        "title": ["Yalli Radeit al-Bu‘ad", "ياللي رضيت البعاد"],
+        "detail": [
+          "The 1939 Jaffa programme credits Yahya with the melody and Ahmad Yusuf with the words, and bills Mari Akkawi as singer. A 1944 Jerusalem Radio listing credits the same song to Yahya and names Yusuf Radwan as singer.",
+          "ينسب برنامج حفلة يافا سنة ١٩٣٩ اللحن إلى يحيى والكلمات إلى أحمد يوسف، ويعلن الأغنية بصوت ماري عكّاوي. وينسب جدول إذاعة القدس سنة ١٩٤٤ اللحن نفسه إلى يحيى، ويُعلن الأغنية بصوت يوسف رضوان."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/", "https://www.nli.org.il/ar/newspapers/falastin/1944/02/26/01/article/20.1/"]
+      },
+      {
+        "title": ["Saqr Quraysh", "صقر قريش"],
+        "detail": [
+          "In June 1941 a radio listing announced an initial performance of this piece about Abd al-Rahman al-Dakhil, with music by Yahya and singing by Fahd Najjar.",
+          "أعلن جدول إذاعي في حزيران ١٩٤١ عن تقديم هذا العمل عن عبد الرحمن الداخل لأول مرة، من تلحين يحيى وغناء فهد نجّار."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/difaa/1941/06/27/01/article/15.1/"]
+      },
+      {
+        "title": ["Al-Shahrur", "الشحرور"],
+        "detail": [
+          "Palestine Broadcasting Service schedules in 1941 list Yahya singing Gibran Khalil Gibran’s poem. A 1944 listing credits Yahya’s setting and names Milad Farah as singer.",
+          "تذكر جداول الإذاعة الفلسطينية سنة ١٩٤١ أن يحيى غنّى قصيدة جبران خليل جبران. وينسب جدول سنة ١٩٤٤ التلحين إلى يحيى، ويذكر ميلاد فرح مغنّياً."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/falastin/1941/04/11/01/article/15.1/", "https://www.nli.org.il/ar/newspapers/difaa/1944/01/25/01/article/17.1/"]
+      },
+      {
+        "title": ["Muhammad · Mawlid anthem", "محمد · نشيد المولد"],
+        "detail": [
+          "A 1943 special broadcast lists a Mawlid anthem titled Muhammad, composed by Yahya and arranged by Yusuf Batrouni for the station’s choir.",
+          "يذكر برنامج خاص أُعلن سنة ١٩٤٣ نشيداً للمولد بعنوان «محمد»، لحّنه يحيى ووزّعه يوسف بتروني لفرقة المنشدين في الإذاعة."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/difaa/1943/03/18/01/article/31/"]
+      },
+      {
+        "title": ["Ta‘ali fi al-Hawa", "تعالي في الهوى"],
+        "detail": [
+          "Filastin’s April 1944 schedule lists the song with words by Ibrahim Karim, music by Yahya and singing by Fahd Najjar.",
+          "يورد جدول إذاعي نشرته «فلسطين» في نيسان ١٩٤٤ الأغنية من كلمات إبراهيم كريم وألحان يحيى وغناء فهد نجّار."
+        ],
+        "sources": ["https://www.nli.org.il/ar/newspapers/falastin/1944/04/08/01/article/19.1/"]
+      },
+      {
         "title": [
           "Kam Laylatin Mana‘a al-Gharamu Manami",
           "كم ليلة منع الغرام منامي"
@@ -605,10 +653,11 @@ window.worksData = [
           "أشواق الحجاز (بلاد الحجاز)"
         ],
         "detail": [
-          "Ibrahim Tuqan wrote the words. The recording credits Saudi with both voice and melody, as does Nazek’s catalogue for the music. A history of Jerusalem radio credits Saudi as singer and Yahya al-Lababidi as composer.",
-          "الأبيات لإبراهيم طوقان. يُسمع فيها صوت السعودي، وينسب ناشر التسجيل اللحن إليه كما يفعل نازك في فهرسه. وتنسب دراسة عن إذاعة القدس الغناء إلى السعودي والتلحين إلى يحيى اللبابيدي."
+          "Ibrahim Tuqan wrote the words. The December 1939 Al-Hamra Cinema programme credits Saudi as singer and Yahya al-Lababidi as composer for that performance. The circulating recording’s uploader and Nazek’s catalogue credit Saudi with a setting. The relationship between the settings remains unclear.",
+          "الأبيات لإبراهيم طوقان. ينسب برنامج حفلة سينما الحمراء في كانون الأول ١٩٣٩ الغناء إلى السعودي والتلحين إلى يحيى اللبابيدي في تلك الحفلة. وينسب ناشر التسجيل المتداول ونازك في فهرسه لحناً إلى السعودي. وتبقى الصلة بين اللحنين غير واضحة."
         ],
         "sources": [
+          "https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/",
           "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99",
           "https://thaqafat.com/2023/06/106648",
           "https://www.youtube.com/watch?v=YA0SZCQUF3s"

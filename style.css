@@ -851,6 +851,35 @@ header {
   line-height: 1.2;
   margin: 0 0 5px;
 }
+.press-row .metadata {
+  margin: 0 0 4px;
+}
+.press-row h3 a,
+.press-notes a {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: .18em;
+}
+.press-row h3 a:hover,
+.press-notes a:hover {
+  text-decoration-color: currentColor;
+}
+.press-excerpt {
+  max-width: 55ch;
+  font-family: Amiri, serif;
+  text-align: start;
+}
+.press-notes {
+  margin: 26px 0 14px;
+  border-block-start: 1px solid var(--line);
+  padding-block-start: 12px;
+}
+.press-notes h2 {
+  font-size: 22px;
+}
+.press-notes li + li {
+  margin-block-start: 8px;
+}
 .source-row {
   display: grid;
   grid-template-columns: 25% 1fr;

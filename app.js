@@ -37,6 +37,7 @@ const esc = (s) =>
 const pagePaths = {
   home: "",
   collection: "collection/",
+  press: "collection/press/",
   life: "biography/",
   works: "repertoire/",
   sources: "sources/",
@@ -405,6 +406,9 @@ function collection() {
         "صور ونوتات وبرامج إذاعية وتسجيلات للاستماع. افتح أي مادة لقراءة وصفها ومعرفة مصدرها والاطّلاع على أصلها.",
       ),
     ) +
+    '<p class="refrow"><a href="' + route("press") + '">' +
+    tr("Browse the historical newspaper index", "تصفّح فهرس الصحافة التاريخية") +
+    '</a></p>' +
     '<div class="toolbar"><div class="filters" aria-label="' +
     tr("Material type", "نوع المادة") +
     '">' +
@@ -428,6 +432,83 @@ function collection() {
     '</div><p class="tally" id="tally" aria-live="polite">' + tally +
     '</p><div class="grid" id="results">' + html + '</div></div>'
   );
+}
+const pressPapers = {
+  falastin: ["Filastin", "فلسطين"],
+  difaa: ["Al-Difa‘", "الدفاع"],
+  meraatalsherk: ["Mir’at al-Sharq", "مرآة الشرق"],
+};
+function pressSource(paper, date, section) {
+  return "https://www.nli.org.il/ar/newspapers/" + paper + "/" +
+    date.replaceAll("-", "/") + "/01/article/" + section + "/";
+}
+function press() {
+  const records = window.pressData;
+  const years = new Map();
+  for (const record of records) {
+    const year = record[0].slice(0, 4);
+    if (!years.has(year)) years.set(year, []);
+    years.get(year).push(record);
+  }
+  const dateFormat = new Intl.DateTimeFormat(tr("en-GB", "ar-PS"), {
+    dateStyle: "long", timeZone: "UTC",
+  });
+  const index = [...years].map(([year, entries], yearIndex) =>
+    '<details class="works-group press-year"' + (yearIndex === 0 ? ' open' : '') +
+    '><summary><span>' + number(year).replace(/[٬,]/g, "") +
+    ' <small>(' + number(entries.length) + ')</small></span>' + icon("down") +
+    '</summary>' + entries.map(([date, paper, section, kind, title, excerpt]) => {
+      const source = pressSource(paper, date, section);
+      const label = t(pressPapers[paper]);
+      const heading = title
+        ? '<span lang="ar" dir="rtl">' + esc(title) + '</span>'
+        : tr("Radio programme listing", "إعلان عن برنامج إذاعي");
+      return '<article class="work-row press-row"' +
+        ' data-press-entry="' + esc(date + " " + pressPapers[paper].join(" ") + " " + kind) + '">' +
+        '<p class="metadata"><time datetime="' + date + '">' +
+        esc(dateFormat.format(new Date(date))) + '</time> · ' + esc(label) + '</p>' +
+        '<h3><a href="' + source + '" target="_blank" rel="noopener noreferrer">' + heading + '</a></h3>' +
+        '<p class="annotation press-excerpt" lang="ar" dir="rtl">' + esc(excerpt) + '</p></article>';
+    }).join("") + '</details>'
+  ).join("");
+  return '<div class="wrap collection-space">' +
+    pageTop(
+      tr("Catalogue", "الفهرس"),
+      tr("Yahya Saudi in the newspapers", "يحيى السعودي في الصحافة"),
+      tr(
+        "Newspaper notices from 1930 to 1948 document concerts, theatre appearances, and radio programmes. Dates refer to the newspaper issue. Programme listings show what was scheduled.",
+        "توثّق الصحف بين ١٩٣٠ و١٩٤٨ حفلات يحيى السعودي ومشاركاته المسرحية وبرامجه الإذاعية. التواريخ هي تواريخ صدور الصحف، وتبيّن جداول الإذاعة ما كان مقرراً بثّه.",
+      ),
+    ) +
+    '<p class="refrow"><a href="' + route("collection") + '">' +
+    tr("Back to the collection", "العودة إلى المقتنيات") + '</a></p>' +
+    '<div class="toolbar">' + searchBox("press-search", tr("Search by date, newspaper or Arabic title", "ابحث بالتاريخ أو الصحيفة أو العنوان")) + '</div>' +
+    '<p class="tally" id="press-tally" aria-live="polite">' + pressCount(records.length) + '</p>' +
+    '<p class="annotation">' + tr(
+      "The Arabic excerpts come from the archive’s search text and can contain transcription errors. Open the linked entry to consult the scan.",
+      "ترد المقتطفات العربية كما تظهر في نصّ البحث وقد تتضمن أخطاء في القراءة الآلية. افتح الرابط للاطّلاع على صورة الصحيفة.",
+    ) + '</p><div class="press-notes">' +
+    '<h2>' + tr("Details still unclear", "تفاصيل ما زالت غير واضحة") + '</h2>' +
+    '<ul><li>' + tr(
+      "Two 1947 schedule excerpts give Yahya’s name and time slot. His role and the programme titles are unclear.",
+      "يذكر مقتطفان من جداول ١٩٤٧ اسم يحيى وموعد ظهوره. ويظلّ دوره وعنوانا البرنامجين غير واضحين.",
+    ) + ' ' + external(pressSource("difaa", "1947-11-06", "28"), tr("6 November", "٦ تشرين الثاني")) +
+    ' · ' + external(pressSource("difaa", "1947-12-05", "32"), tr("5 December", "٥ كانون الأول")) +
+    '</li><li>' + tr(
+      "The 1939 Jaffa programme credits Yahya al-Lababidi’s setting of Ashwaq al-Hijaz. The catalogue also records a setting credited to Saudi. How the two settings are related remains unclear.",
+      "ينسب برنامج حفلة يافا سنة ١٩٣٩ لحن «أشواق الحجاز» إلى يحيى اللبابيدي. ويورد فهرس الأعمال لحناً منسوباً إلى السعودي أيضاً. وتبقى الصلة بين اللحنين غير واضحة.",
+    ) + ' ' + external(pressSource("difaa", "1939-12-29", "14"), tr("Jaffa programme", "برنامج حفلة يافا")) +
+    '</li></ul></div><div id="press-index">' + index + '</div>' +
+    '<p class="annotation">' + external(
+      "https://jrayed.org/en/newspapers/terms-of-use",
+      tr(
+        "Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+        "جرايد: الصحف العربية من فلسطين العثمانية والانتدابية، jrayed.nli.org.il، من تأسيس المكتبة الوطنية الإسرائيلية",
+      ),
+    ) + '</p></div>';
+}
+function pressCount(count) {
+  return tr(count === 1 ? "1 newspaper entry" : number(count) + " newspaper entries", "عدد المواد الصحفية: " + number(count));
 }
 function life() {
   return (
@@ -479,6 +560,7 @@ function workLinks(x) {
     "www.youtube.com": ["Watch or listen", "شاهد أو استمع"],
     "www.maqamworld.com": ["MaqamWorld", "عالم المقامات"],
     "www.al-fann.net": ["Al-Fann", "الفنّ"],
+    "www.nli.org.il": ["Jrayed newspaper archive", "أرشيف جرايد للصحف"],
   };
   return x.sources
     .map((url) => {
@@ -591,7 +673,7 @@ function sources() {
     "</div></div>"
   );
 }
-const renderers = { home, collection, life, works, sources };
+const renderers = { home, collection, press, life, works, sources };
 function renderDocument(page, locale, root) {
   state = { page, cat: "all", item: null };
   language = locale;
@@ -809,6 +891,22 @@ function startBrowser() {
     if (e.target.id === "collection-search") updateCollection();
     if (e.target.id === "work-search") {
       updateResults(workResults, "work-tally", "work-content", e.target.value);
+    }
+    if (e.target.id === "press-search") {
+      const query = e.target.value.trim();
+      let total = 0;
+      document.querySelectorAll(".press-year").forEach((year, index) => {
+        let count = 0;
+        year.querySelectorAll("[data-press-entry]").forEach((entry) => {
+          entry.hidden = !matches(entry.dataset.pressEntry + " " + entry.textContent, query);
+          if (!entry.hidden) count++;
+        });
+        year.hidden = count === 0;
+        year.open = query ? count > 0 : index === 0;
+        year.querySelector("summary small").textContent = "(" + number(count) + ")";
+        total += count;
+      });
+      document.getElementById("press-tally").textContent = pressCount(total);
     }
   });
   dlg.addEventListener("cancel", (e) => {
