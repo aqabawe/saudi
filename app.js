@@ -37,7 +37,7 @@ const esc = (s) =>
 const pagePaths = {
   home: "",
   collection: "collection/",
-  press: "collection/press/",
+  press: "press/",
   life: "biography/",
   works: "repertoire/",
   sources: "sources/",
@@ -45,6 +45,7 @@ const pagePaths = {
 const names = {
   home: ["Overview", "الرئيسية"],
   collection: ["Collection", "المقتنيات"],
+  press: ["Newspapers", "الصحف"],
   life: ["Biography", "السيرة"],
   works: ["Repertoire", "الأعمال"],
   sources: ["Sources", "المصادر"],
@@ -493,8 +494,6 @@ function press() {
         "توثّق الصحف بين ١٩٣٠ و١٩٤٨ حفلات يحيى السعودي ومشاركاته المسرحية وبرامجه الإذاعية. التواريخ هي تواريخ صدور الصحف، وتبيّن جداول الإذاعة ما كان مقرراً بثّه.",
       ),
     ) +
-    '<p class="refrow"><a href="' + route("collection") + '">' +
-    tr("Back to the collection", "العودة إلى المقتنيات") + '</a></p>' +
     '<div class="toolbar">' + searchBox("press-search", tr("Search by date, newspaper or Arabic title", "ابحث بالتاريخ أو الصحيفة أو العنوان")) + '</div>' +
     '<p class="tally" id="press-tally" aria-live="polite">' + pressCount(records.length) + '</p>' +
     '<p class="annotation">' + tr(
