@@ -248,8 +248,8 @@ window.sourceData = [
       "صميم الشريف · الموسوعة العربية، المجلد العاشر"
     ],
     "note": [
-      "Describes his Jerusalem childhood, twelve years leading the radio ensemble, teaching appointment in Damascus and repertoire. The entry places his death in Damascus.",
-      "يروي طفولته المقدسية ورئاسته لفرقة الإذاعة اثني عشر عاماً وتعيينه في معهد دمشق. ويفصّل ما لحّن وما غنّى، ويجعل وفاته في دمشق."
+      "Describes his Jerusalem childhood, twelve years leading the radio ensemble, teaching appointment in Damascus and repertoire.",
+      "يروي طفولته المقدسية ورئاسته لفرقة الإذاعة اثني عشر عاماً وتعيينه في معهد دمشق، ويفصّل ما لحّن وما غنّى."
     ],
     "url": "https://arab-ency.com.sy/details/11518"
   },

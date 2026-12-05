@@ -121,9 +121,9 @@
     },
     {
       date:["1965","١٩٦٥"],
-      title:["Two accounts of his final journey","روايتان عن رحيله"],
-      body:["Yahya died in 1965. Samim al-Sharif’s entry in the Arab Encyclopedia gives Damascus as the place of death, and the AMAR Foundation records the same city. Hussein Nazek gives a different account: he says Yahya died in Amman and was buried in Jerusalem.","توفّي يحيى السعودي سنة ١٩٦٥. حدّد صميم الشريف في الموسوعة العربية دمشق مكاناً لوفاته، وهو ما تذكره أيضاً مؤسسة «أمار». أمّا حسين نازك فكتب أنه توفّي في عمّان ودُفن في القدس."],
-      sources:[enc,nazek(98),source("AMAR Foundation · artist catalogue","مؤسسة أمار · دليل الفنانين","https://www.amar-foundation.org/ar/artists/يحيى-السعودي/")]
+      title:["Death in Amman","الوفاة في عمّان"],
+      body:["Yahya died in Amman in 1965. Hussein Nazek records that he was buried in Jerusalem.","توفّي يحيى السعودي في عمّان سنة ١٩٦٥. ويذكر حسين نازك أنه دُفن في القدس."],
+      sources:[nazek(98)]
     }
   ];
 })();
