@@ -1,0 +1,339 @@
+window.baseItems = [
+  {
+    "id": "radio-ensemble",
+    "kind": "photo",
+    "image": "ensemble.jpg",
+    "title": [
+      "The Jerusalem radio ensemble",
+      "فرقة إذاعة القدس"
+    ],
+    "date": [
+      "1936–1946",
+      "١٩٣٦–١٩٤٦"
+    ],
+    "credit": [
+      "Matson Photo Service · Library of Congress",
+      "وكالة ماتسون للتصوير · مكتبة الكونغرس"
+    ],
+    "text": [
+      "Yahya sits at the far left, his oud resting upright beside him. The Library of Congress identifies the players in this Jerusalem studio photograph. Among them are Ibrahim Abdel-Al on qanun, Arteen Santurji on santur and Tawfiq Jawhariyya on flute. The microphone hangs above them.",
+      "يجلس يحيى في أقصى يسار الصورة وعوده مسنود إلى جانبه. ويسمّي فهرس مكتبة الكونغرس العازفين في استوديو القدس، ومنهم إبراهيم عبد العال على القانون، وأرتين سنترجي على السنطور، وتوفيق جوهرية على الناي. ويتدلّى الميكروفون فوق الفرقة."
+    ],
+    "source": "https://www.loc.gov/item/2019704532/",
+    "more": [
+      [
+        "Jerusalem Story",
+        "قصة القدس",
+        "https://www.jerusalemstory.com/en/photo/sounds-jerusalem"
+      ]
+    ],
+    "ref": "LC-DIG-matpc-14326"
+  },
+  {
+    "id": "zalimi-score",
+    "kind": "document",
+    "image": "score-zalimi.jpg",
+    "art": "score",
+    "title": [
+      "Ya Zalimi Haqqan",
+      "يا ظالمي حقّاً"
+    ],
+    "date": [
+      "Score · published 2007",
+      "تدوين موسيقي · نُشر ٢٠٠٧"
+    ],
+    "credit": [
+      "Al-Hayat al-Musiqiyya · issue 44, p. 101",
+      "الحياة الموسيقية · العدد ٤٤، ص ١٠١"
+    ],
+    "text": [
+      "The opening of a score for one of Saudi’s muwashshahat. The notation gives the maqam as Hijazkar Kurd and the rhythmic cycle as sama‘i thaqil. Hussein Nazek reproduced the score and the words on facing pages of his profile. The score gives the opening as “Ya Zalimni Haqqan”, a slight textual variant of the catalogue title.",
+      "مطلع تدوين لإحدى موشحات السعودي من مقام الحجاز كار كرد وإيقاع السماعي الثقيل. نشر حسين نازك النوتة والكلمات في صفحتين متقابلتين ضمن مقالته عن الموسيقي. ويَرِد المطلع في النوتة بصيغة «يا ظالمني حقّاً»."
+    ],
+    "source": "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=101",
+    "more": [
+      [
+        "Hear Fata Dimashq sing it",
+        "استمع إليه بصوت فتى دمشق",
+        "https://www.youtube.com/watch?v=gMPh2p_Q0b0"
+      ]
+    ]
+  },
+  {
+    "id": "sallam-score",
+    "kind": "document",
+    "image": "score-sallam.jpg",
+    "art": "score",
+    "title": [
+      "Sallam Allah",
+      "سلّم الله"
+    ],
+    "date": [
+      "Score · published 2007",
+      "تدوين موسيقي · نُشر ٢٠٠٧"
+    ],
+    "credit": [
+      "Al-Hayat al-Musiqiyya · issue 44, p. 103",
+      "الحياة الموسيقية · العدد ٤٤، ص ١٠٣"
+    ],
+    "text": [
+      "A second notated muwashshah in Nazek’s article, setting poetry by Baha al-Din Zuhayr. The metre is the seven-beat dawr hindi. The source links to the full score.",
+      "موشح ثانٍ أورد نازك تدوينه، لحّن فيه السعودي شعراً لبهاء الدين زهير على إيقاع الدور الهندي ذي الضربات السبع. يتيح المصدر قراءة النوتة كاملة."
+    ],
+    "source": "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=103"
+  },
+  {
+    "id": "jundi-portrait",
+    "kind": "photo",
+    "image": "portrait.jpg",
+    "title": [
+      "A portrait published in his lifetime",
+      "صورة منشورة في حياته"
+    ],
+    "date": [
+      "Published 1954",
+      "نُشرت عام ١٩٥٤"
+    ],
+    "credit": [
+      "Adham al-Jundi · A‘lam al-adab wa-l-fann, p. 290",
+      "أدهم آل الجندي · أعلام الأدب والفن، ص ٢٩٠"
+    ],
+    "text": [
+      "The portrait appears alongside the entry for Yahya Saudi in the first volume of Adham al-Jundi’s biographical collection. The book was published while Saudi was working in Damascus. Columbia University Libraries’ copy is digitised by Arabic Collections Online.",
+      "نشر أدهم آل الجندي هذه الصورة مع ترجمته ليحيى السعودي في الجزء الأول من «أعلام الأدب والفن»، حين كان السعودي يعمل في دمشق. وتتيح «المجموعات العربية على الإنترنت» النسخة المرقمنة المحفوظة في مكتبات جامعة كولومبيا."
+    ],
+    "source": "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300"
+  },
+  {
+    "id": "filastin",
+    "kind": "document",
+    "art": "type",
+    "cover": [
+      "Filastin",
+      "فلسطين"
+    ],
+    "title": [
+      "An evening on the air",
+      "سهرة على أثير القدس"
+    ],
+    "date": [
+      "4 January 1940",
+      "٤ كانون الثاني ١٩٤٠"
+    ],
+    "credit": [
+      "Filastin newspaper · issue 4267",
+      "صحيفة فلسطين · العدد ٤٢٦٧"
+    ],
+    "text": [
+      "The evening listings give Saudi and the Arabic radio ensemble the 7:10 p.m. slot. At 7:30 the news and weather followed. Andrea Stanton transcribes the schedule in her history of Palestine Radio.",
+      "يظهر اسم السعودي وفرقة الإذاعة العربية في برنامج الساعة السابعة وعشر دقائق مساءً، وتلي وصلتهما نشرة الأخبار والطقس في السابعة والنصف. وتنقل أندريا ستانتون البرنامج في دراستها عن محطة الإذاعة الفلسطينية."
+    ],
+    "source": "https://www.nli.org.il/en/newspapers/falastin/1940/01/04/01",
+    "more": [
+      [
+        "Schedule transcription",
+        "قراءة البرنامج",
+        "https://www.palquest.org/en/highlight/33461/palestine-radio-1936-1948"
+      ]
+    ]
+  },
+  {
+    "id": "huna",
+    "kind": "document",
+    "cover": [
+      "Huna al-Quds",
+      "هنا القدس"
+    ],
+    "title": [
+      "The musicians of Huna al-Quds",
+      "موسيقيو «هنا القدس»"
+    ],
+    "date": [
+      "21 July 1940",
+      "٢١ تموز ١٩٤٠"
+    ],
+    "credit": [
+      "Huna al-Quds magazine · issue 14",
+      "مجلة هنا القدس · العدد ١٤"
+    ],
+    "text": [
+      "Six musicians appear in this detail from the magazine’s illustrated feature. The two-page feature also lists Yahya as ensemble leader. His name belongs to the wider feature; this detail shows colleagues including Muhammad Ghazi and Ruhi al-Khammash.",
+      "ستة من موسيقيي الإذاعة في جزء من ملف مصوّر امتدّ على صفحتين ورد فيهما اسم يحيى رئيساً للتخت الموسيقي. وتظهر في هذه اللقطة صور عدد من زملائه، منهم محمد غازي وروحي الخماش."
+    ],
+    "source": "https://www.nli.org.il/en/newspapers/hunaalquds/1940/07/21/01",
+    "image": "huna-panel.jpg",
+    "more": [
+      [
+        "Reproduced magazine panel",
+        "صورة من العدد",
+        "https://www.dooz.ps/p/147887"
+      ]
+    ]
+  },
+  {
+    "id": "cairo",
+    "kind": "document",
+    "art": "type",
+    "cover": [
+      "Egyptian Radio",
+      "الراديو المصري"
+    ],
+    "title": [
+      "An invitation to Cairo’s airwaves",
+      "ضيوف الأثير في القاهرة"
+    ],
+    "date": [
+      "25 March 1939",
+      "٢٥ آذار ١٩٣٩"
+    ],
+    "credit": [
+      "Egyptian Radio Magazine · reproduced by Loab Hammoud",
+      "مجلة الراديو المصري · نقلها لؤاب حمود"
+    ],
+    "text": [
+      "An Egyptian radio advertisement introduced Palestinian musicians scheduled to appear in Cairo that April. Figure 6 of Loab Hammoud’s study reproduces the illustrated page, which identifies Yahya in the top row, at centre, alongside Mari Akkawi and other visiting artists.",
+      "عرّف إعلان إذاعي مصري بفنانين فلسطينيين كان من المقرر أن يشاركوا في برامج القاهرة في نيسان. ويضمّ الشكل السادس من دراسة حمود صورة الصفحة، ويظهر فيها يحيى في وسط الصفّ العلوي، إلى جانب ماري عكاوي وفنانين آخرين."
+    ],
+    "source": "https://doi.org/10.1080/0377919X.2024.2393046",
+    "more": [
+      [
+        "Author’s copy",
+        "نسخة الباحث",
+        "https://www.academia.edu/123299520/Arab_Art_Music_between_Cosmopolitanism_and_Nationalism_in_Mandate_Palestine"
+      ]
+    ]
+  },
+  {
+    "id": "nazek",
+    "kind": "document",
+    "art": "type",
+    "cover": [
+      "Al-Hayat al-Musiqiyya",
+      "الحياة الموسيقية"
+    ],
+    "title": [
+      "Hussein Nazek remembers",
+      "يحيى في ذاكرة حسين نازك"
+    ],
+    "date": [
+      "2007 · recollections",
+      "٢٠٠٧ · ذكريات"
+    ],
+    "credit": [
+      "Hussein Nazek · Al-Hayat al-Musiqiyya, pp. 94–104",
+      "حسين نازك · الحياة الموسيقية، ص ٩٤–١٠٤"
+    ],
+    "text": [
+      "Nazek remembers meeting his father’s friend in Amman and spending an afternoon answering the older musician’s questions about music. The profile includes a list of 22 works and notation for two muwashshahat.",
+      "يستعيد نازك لقاءه بصديق والده في عمّان والأسئلة التي وجّهها إليه السعودي عن الموسيقى في جلسة امتدت ساعات. ويورد في مقالته قائمة باثنين وعشرين عملاً وتدويناً لموشّحَين."
+    ],
+    "source": "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=94"
+  },
+  {
+    "id": "amar-portrait",
+    "kind": "photo",
+    "art": "type",
+    "cover": [
+      "AMAR",
+      "أمار"
+    ],
+    "title": [
+      "The AMAR artist portrait",
+      "صورة الفنان في أرشيف أمار"
+    ],
+    "date": [
+      "Undated portrait",
+      "صورة غير مؤرخة"
+    ],
+    "credit": [
+      "Foundation for Arab Music Archiving & Research",
+      "مؤسسة التوثيق والبحث في الموسيقى العربية"
+    ],
+    "text": [
+      "AMAR publishes a portrait with its bilingual artist entry. The entry documents Saudi’s Jerusalem education, oud playing, and appointment in Damascus. The portrait can be viewed on the foundation’s page.",
+      "تنشر أمار صورة للفنان مع ترجمته بالعربية والإنجليزية. وتوثّق دراسته في القدس وعزفه على العود وتعيينه في دمشق. يمكن مشاهدة الصورة على صفحة المؤسسة."
+    ],
+    "source": "https://www.amar-foundation.org/ar/artists/يحيى-السعودي/"
+  },
+  {
+    "id": "radio-opening",
+    "kind": "photo",
+    "image": "radio-opening.jpg",
+    "title": [
+      "Opening day in Ramallah",
+      "يوم الافتتاح في رام الله"
+    ],
+    "date": [
+      "30 March 1936 · context",
+      "٣٠ آذار ١٩٣٦ · من تاريخ الإذاعة"
+    ],
+    "credit": [
+      "Matson Collection · Library of Congress",
+      "مجموعة ماتسون · مكتبة الكونغرس"
+    ],
+    "text": [
+      "A crowd gathers in Ramallah for the opening of the Palestine Broadcasting Service, the station whose Arabic ensemble Saudi would lead in Jerusalem. This photograph documents the occasion.",
+      "جمهور احتشد في رام الله لافتتاح دار الإذاعة الفلسطينية التي تولّى السعودي قيادة فرقتها الموسيقية الشرقية في القدس. توثّق هذه اللقطة مناسبة الافتتاح."
+    ],
+    "source": "https://www.loc.gov/item/2019707548/"
+  },
+  {
+    "id": "oud-studio",
+    "kind": "photo",
+    "image": "solo.jpg",
+    "title": [
+      "An oud at the studio microphone",
+      "عود أمام ميكروفون الاستوديو"
+    ],
+    "date": [
+      "1936–1946",
+      "١٩٣٦–١٩٤٦"
+    ],
+    "credit": [
+      "Matson Photo Service · Library of Congress",
+      "وكالة ماتسون للتصوير · مكتبة الكونغرس"
+    ],
+    "text": [
+      "This photograph illustrates the Qattan Foundation’s radio biography of Saudi. The Library of Congress catalogues the negative as a Jerusalem radio studio photograph without naming the player.",
+      "استخدمت مؤسسة عبد المحسن القطّان هذه الصورة للتعريف ببرنامجها عن يحيى السعودي. وتفهرس مكتبة الكونغرس السالب ضمن صور فنّاني إذاعة القدس من دون أن تسمّي العازف."
+    ],
+    "source": "https://www.loc.gov/item/2019704526/",
+    "more": [
+      [
+        "Qattan radio biography",
+        "البرنامج الإذاعي لمؤسسة القطّان",
+        "https://www.youtube.com/watch?v=P8kDHYDv7BA"
+      ]
+    ],
+    "ref": "LC-DIG-matpc-14320"
+  },
+  {
+    "id": "jundi-page",
+    "kind": "document",
+    "image": "biography-page.jpg",
+    "title": [
+      "A biography printed in Damascus",
+      "ترجمة طُبعت في دمشق"
+    ],
+    "date": [
+      "1954 · volume I, p. 290",
+      "١٩٥٤ · الجزء الأول، ص ٢٩٠"
+    ],
+    "credit": [
+      "Adham al-Jundi · A‘lam al-adab wa-l-fann, p. 290",
+      "أدهم آل الجندي · أعلام الأدب والفن، ص ٢٩٠"
+    ],
+    "text": [
+      "Al-Jundi devoted an entry to Saudi while the musician was still alive. Beginning on page 290, it traces his schooldays, his study of notation and his years leading the radio ensemble. The original book continues beyond this opening page.",
+      "أفرد أدهم آل الجندي ترجمة للسعودي في حياته، تبدأ في الصفحة ٢٩٠ وتتناول نشأته وتعلّمه التدوين الموسيقي وقيادته فرقة الإذاعة. يمكن متابعة بقية الترجمة بتقليب صفحات النسخة الأصلية."
+    ],
+    "source": "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300",
+    "more": [
+      [
+        "Text transcription",
+        "النص المنقول",
+        "https://tarajm.com/people/100674"
+      ]
+    ]
+  }
+];

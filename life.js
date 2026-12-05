@@ -1,0 +1,87 @@
+(() => {
+  const source = (en, ar, url) => ({name: [en, ar], url});
+  const jundi = source("Adham al-Jundi, 1954 · p. 290", "أدهم آل الجندي، ١٩٥٤ · ص ٢٩٠", "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300");
+  const enc = source("Arab Encyclopedia · Samim al-Sharif", "الموسوعة العربية · صميم الشريف", "https://arab-ency.com.sy/details/11518");
+  const qattan = source("A. M. Qattan Foundation · Taraddud", "مؤسسة عبد المحسن القطّان · تردّد", "https://www.youtube.com/watch?v=P8kDHYDv7BA");
+  const nazek = (page) => source("Hussein Nazek’s recollections · p. " + page, "من ذكريات حسين نازك · ص " + String(page).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d]), "https://www.arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=" + page);
+  window.lifeData = [
+    {
+      date:["1905","١٩٠٥"],
+      title:["A singer’s childhood in Jerusalem","طفولة في القدس"],
+      body:["Yahya, son of As‘ad al-Saudi, attended Jerusalem’s Rawdat al-Ma‘arif school. His father died when he was ten and his uncle Musa took him into his care. It was at school that he first found an audience, leading the singers and taking the main parts in end-of-year performances.","وُلد يحيى بن أسعد السعودي في القدس ودرس في مدرسة روضة المعارف الأهلية. فقد والده وهو في العاشرة، فتولّى عمّه موسى رعايته. وفي حفلات المدرسة وجد جمهوره الأول، إذ كان يقود فرقة المنشدين ويؤدي الأدوار الرئيسية في ختام العام الدراسي."],
+      sources:[jundi,qattan]
+    },
+    {
+      date:["From 1919","منذ ١٩١٩"],
+      title:["His first oud","عوده الأول"],
+      body:["After leaving school, Yahya bought an oud with money he had earned. Hussein Nazek remembered the trade he shared with his brothers and Nazek’s father: they had learned to make shoes together. Yahya worked out how to sing and accompany himself on the oud. Later, Yusuf Batrouni taught him to read musical notation.","بعد أن ترك المدرسة، اشترى يحيى من كسب يده العود الذي تمنّى اقتناءه. وذكر حسين نازك أن يحيى وإخوته ووالد نازك تعلّموا صناعة الأحذية معاً. تمرّن يحيى على العود بنفسه حتى أصبح يغنّي ويعزف في آن واحد، ثم تعلّم قراءة النوتة الموسيقية على يد يوسف بتروني."],
+      sources:[enc,nazek(94),jundi]
+    },
+    {
+      date:["August 1929","آب ١٩٢٩"],
+      title:["Concerts at Amman’s Philadelphia Hotel","حفلات في فندق فيلادلفيا بعمّان"],
+      body:["Years before Jerusalem Radio opened, Yahya was already singing for audiences in Amman. Drawing on two Palestinian newspaper accounts from August 1929, historian Sayed Ali Ismail places him at the Philadelphia Hotel for a series of concerts with violinist Sami al-Shawwa and santur player Artin.","قبل افتتاح إذاعة القدس بسنوات، كان جمهور عمّان يعرف صوت يحيى. نقل الباحث سيد علي إسماعيل عن صحيفتَي «فلسطين» و«الجامعة العربية» في آب ١٩٢٩ أن السعودي شارك في إحياء حفلات بفندق فيلادلفيا مع عازف الكمان سامي الشوّا وعازف السنطور أرتين."],
+      sources:[source("Al-Ma‘rifa · Sayed Ali Ismail, pp. 127, 131", "المعرفة · سيد علي إسماعيل، ص ١٢٧ و١٣١", "https://syrbook.gov.sy/wp-content/uploads/2023/08/Book714-715.pdf#page=127"),source("Filastin · 8 August 1929 issue","جريدة فلسطين · عدد ٨ آب ١٩٢٩","https://www.nli.org.il/en/newspapers/falastin/1929/08/08/01/")]
+    },
+    {
+      date:["1936","١٩٣٦"],
+      title:["Leading an ensemble at Jerusalem Radio","على رأس فرقة إذاعة القدس"],
+      body:["When the Palestine Broadcasting Service opened, Yahya helped form its Arabic music ensemble. He led it for twelve years. Among the musicians at his side were Ibrahim Abd al-Aal on qanun, Basil Sarweh on riq and Michel Awad on violin. Their repertoire included vocal works by Sayed Darwish.","مع افتتاح دار الإذاعة الفلسطينية، شارك يحيى في تأسيس فرقتها للموسيقى الشرقية وتولّى قيادتها اثنتي عشرة سنة. ومن رفاقه فيها إبراهيم عبد العال على القانون، وباسيل سروة على الرقّ، وميشيل عوض على الكمان. وكان من جملة ما قدّموه أدوارٌ لسيد درويش."],
+      sources:[qattan,enc]
+    },
+    {
+      date:["April 1939","نيسان ١٩٣٩"],
+      title:["Jerusalem musicians on Egyptian radio","فنانو إذاعة القدس على الأثير المصري"],
+      body:["Egyptian radio hosted Yahya alongside fellow broadcasters from Palestine. An illustrated announcement in the Egyptian Radio Magazine names him with Mari Akkawi, Yousef Radwan and Artin Santurji, among others. Loab Hammoud reproduced the page in a study of music in Mandate Palestine.","استضافت الإذاعة المصرية يحيى مع عدد من زملائه العاملين في إذاعة القدس. وظهر اسمه إلى جانب ماري عكّاوي ويوسف رضوان وأرتين سنطورجي وغيرهم في إعلان مصوّر نشرته مجلة الإذاعة المصرية. ونُشرت صورة الإعلان لاحقاً في دراسة عن الموسيقى في فلسطين زمن الانتداب."],
+      sources:[source("Egyptian Radio Magazine · reproduced in figure 6", "مجلة الراديو المصري · الإعلان في الشكل ٦", "https://doi.org/10.1080/0377919X.2024.2393046")]
+    },
+    {
+      date:["4 January 1940","٤ كانون الثاني ١٩٤٠"],
+      title:["On the air at ten past seven","موعد الحفلة في السابعة وعشر دقائق"],
+      body:["The newspaper Filastin printed the evening’s radio schedule. At 7:10, listeners could tune in for a performance by Yahya and the station’s Arabic music ensemble. The listing preserves an exact time when a household could turn the dial and expect to hear him.","نشرت جريدة «فلسطين» برنامج تلك الأمسية الإذاعية. وفي السابعة وعشر دقائق جاء موعد حفلة يحيى السعودي وفرقة الإذاعة العربية. هكذا حفظت لنا الصحيفة ساعةً بعينها كان بوسع أهل البيت أن يفتحوا المذياع فيها ليسمعوه."],
+      sources:[source("Institute for Palestine Studies · reproduced schedule","مؤسسة الدراسات الفلسطينية · جدول البرامج","https://www.palquest.org/en/highlight/33461/palestine-radio-1936-1948"),source("Filastin · digitized newspaper issue","جريدة فلسطين · العدد المصوّر","https://www.nli.org.il/en/newspapers/falastin/1940/01/04/01")]
+    },
+    {
+      date:["1944","١٩٤٤"],
+      title:["A weekly slot for a folk singer","ربع ساعة أسبوعية لمغنٍّ شعبي"],
+      body:["The Palestinian folk poet Ahmad Aziz recalled meeting Yahya when the station invited him to sing in 1944. Aziz offered to sing all week. Yahya offered four Palestine pounds for a quarter-hour each week, explaining that the station had other singers to make room for. Poet Izz al-Din al-Manasra recorded this memory in interviews with Aziz in 1982.","روى الشاعر الشعبي أحمد عزيز أنه التقى يحيى عندما دعته الإذاعة للغناء سنة ١٩٤٤. قال عزيز إنه يستطيع الغناء من الجمعة إلى الجمعة، فعرض عليه يحيى أربع ليرات فلسطينية لقاء ربع ساعة في الأسبوع، فهناك مطربون آخرون لهم نصيبهم من وقت الإذاعة. حفظ عز الدين المناصرة هذه الذكرى في مقابلات أجراها مع عزيز عام ١٩٨٢."],
+      sources:[source("Ahmad Aziz’s account · Al-Jafra interviews","رواية أحمد عزيز · حوارات الجفرا","https://ajalia.com/article/49")]
+    },
+    {
+      date:["1946","١٩٤٦"],
+      title:["What Eid gave the composer","ماذا كان العيد يعني للملحّن؟"],
+      body:["The Palestinian magazine Al-Muntada asked musicians how a holiday affected their composing. In Hamza al-Buheisi’s account of the interview, Yahya said that the joy of Eid often brought out his best melodies. He named Wulida al-Huda as a piece he had set for the occasion.","سألت مجلة «المنتدى» الفلسطينية عدداً من الموسيقيين عن أثر العيد في ألحانهم. وبحسب ما نقله حمزة البحيصي عن ذلك الحوار، كان السعودي يرى أن فرحة العيد تبعث فيه الرغبة في التلحين، وأن من أوفق ألحانه ما وضعه في العيد. وذكر قصيدة «وُلِد الهدى» مثالاً على ما لحّنه للمناسبة."],
+      sources:[source("Hamza al-Buheisi · Al-Araby Al-Jadeed","حمزة البحيصي · العربي الجديد","https://www.alaraby.co.uk/في-حجرة-التأليف-عن-الألحان-وما-يقف-وراءها")]
+    },
+    {
+      date:["1948","١٩٤٨"],
+      title:["Displacement to Damascus","من القدس إلى دمشق بعد النكبة"],
+      body:["The Nakba forced Yahya from Palestine. Al-Jundi, writing during his lifetime, says he waited a year in Damascus in the hope of returning home. At Damascus Radio, Shafiq Shabib entrusted him with supervising music, rehearsing the choir and helping singers record the older repertoire.","هجّرت النكبة يحيى من فلسطين إلى دمشق. وكتب أدهم الجندي في حياته أنه أمضى هناك سنة على أمل العودة إلى بلاده. وفي إذاعة دمشق عهد إليه شفيق شبيب بالإشراف على الموسيقى وتدريب الجوقة الغنائية والعمل مع المطربين على تسجيل ألحان التراث."],
+      sources:[jundi,enc]
+    },
+    {
+      date:["1950–1951","١٩٥٠–١٩٥١"],
+      title:["Teaching oud and muwashshahat","تدريس العود والموشّحات"],
+      body:["In December 1950, Yahya was appointed artistic adviser and teacher at the Eastern Music Institute in Damascus. Classes began in March 1951. He taught oud, Arab music and muwashshahat. One pupil, Adnan Abu al-Shamat, studied composition with him as well as the dawr, a vocal form in the classical Arabic tradition.","في كانون الأول ١٩٥٠ عُيّن السعودي مستشاراً فنياً ومدرّساً في المعهد الموسيقي الشرقي بدمشق، وبدأت الدروس في آذار ١٩٥١. درّس العود وعلوم الموسيقى الشرقية والموشحات. ومن تلامذته عدنان أبو الشامات، الذي أخذ عنه التلحين وفنّ الدور الغنائي."],
+      sources:[enc,source("Music in Syria · Adnan Abu al-Shamat’s training","الموسيقا في سورية · دراسة عدنان أبو الشامات","https://www.arabicmusicallibrary.com/Library%20Books/Syrian%20Music%20and%20arts.pdf")]
+    },
+    {
+      date:["1959","١٩٥٩"],
+      title:["The Damascus radio years","سنوات الإذاعة السورية"],
+      body:["When the institute closed in 1959, Yahya continued working at Syrian Radio. The Arab Encyclopedia lists his recordings of Sayed Darwish songs for Damascus, including Ana Huweit and Ya Fu’adi Leh Bete‘shaq. It also credits him with original compositions for voices including Mary Jubran and Karawan.","بعد إغلاق المعهد عام ١٩٥٩، واصل يحيى عمله في الإذاعة السورية. ومن تسجيلاته لإذاعة دمشق، كما تذكر الموسوعة العربية، دورا «أنا هويت» و«يا فؤادي ليه بتعشق» من ألحان سيد درويش. ومن الأصوات التي غنّت ألحان السعودي ماري جبران وكروان."],
+      sources:[enc]
+    },
+    {
+      date:["1962","١٩٦٢"],
+      title:["An afternoon with Hussein Nazek","في بيت حسين نازك بعمّان"],
+      body:["Hussein Nazek remembered coming home late for lunch in Amman and finding his father with his childhood friend, Abu As‘ad: Yahya Saudi. Yahya asked the young musician question after question. Their conversation lasted until evening. Nazek, then studying with Yusuf Khasho, remembered Yahya’s wish to learn more about writing for orchestra. The Palestinian news agency WAFA dates the meeting to 1962 and says Nazek learned from him during several months that Yahya spent at Amman Radio.","عاد حسين نازك يوماً متأخراً عن الغداء، فوجد في دارهم بعمّان ضيفاً من رفاق طفولة أبيه: أبا أسعد، يحيى السعودي. أخذ يحيى يسأل الفتى عن الموسيقى، وامتد الحديث إلى المساء. وكان نازك يومها تلميذاً ليوسف خاشو. وبقي في ذاكرته أن السعودي نفسه كان يتمنّى التوسّع في دراسة الكتابة للأوركسترا. وتؤرّخ وكالة «وفا» تعارفهما بسنة ١٩٦٢، وتذكر أن نازك أخذ عن السعودي من علوم الموسيقى الشرقية في الأشهر التي أمضاها في إذاعة عمّان."],
+      sources:[nazek(94),nazek(95),source("WAFA · biography of Hussein Nazek","وفا · سيرة حسين نازك","https://info.wafa.ps/Home/PersonDetails/383")]
+    },
+    {
+      date:["1965","١٩٦٥"],
+      title:["Two accounts of his final journey","روايتان عن رحيله"],
+      body:["Yahya died in 1965. Samim al-Sharif’s entry in the Arab Encyclopedia gives Damascus as the place of death, and the AMAR Foundation records the same city. Hussein Nazek gives a different account: he says Yahya died in Amman and was buried in Jerusalem.","توفّي يحيى السعودي سنة ١٩٦٥. حدّد صميم الشريف في الموسوعة العربية دمشق مكاناً لوفاته، وهو ما تذكره أيضاً مؤسسة «أمار». أمّا حسين نازك فكتب أنه توفّي في عمّان ودُفن في القدس."],
+      sources:[enc,nazek(98),source("AMAR Foundation · artist catalogue","مؤسسة أمار · دليل الفنانين","https://www.amar-foundation.org/ar/artists/يحيى-السعودي/")]
+    }
+  ];
+})();
