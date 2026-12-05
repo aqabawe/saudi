@@ -211,6 +211,19 @@ window.worksData = [
     "entries": [
       {
         "title": [
+          "Kam Laylatin Mana‘a al-Gharamu Manami",
+          "كم ليلة منع الغرام منامي"
+        ],
+        "detail": [
+          "Yahya sings on side one of Baidaphon B 090945. The label shortens the title to “Kam leilatin.” Nawa published this transfer in 2023.",
+          "يغنّي يحيى على الوجه الأول من أسطوانة بيضافون B 090945، ويحمل ملصقها العنوان المختصر «كم ليلة منع الغرام». نشرت مؤسسة نوى التسجيل سنة ٢٠٢٣."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=eFmMvJh8GK4"
+        ]
+      },
+      {
+        "title": [
           "Dawam al-Hal min al-Muhal",
           "دوام الحال من المحال"
         ],
@@ -244,10 +257,11 @@ window.worksData = [
           "وُلد الهدى"
         ],
         "detail": [
-          "In a 1946 interview with the Palestinian magazine Al-Muntada, Saudi recalled composing this setting for Eid and described the joy of writing music for the occasion.",
-          "في حوار نشرته مجلة «المنتدى» الفلسطينية سنة ١٩٤٦، تذكّر السعودي تلحين هذه القصيدة للعيد وتحدّث عن البهجة التي كانت تدفعه إلى التلحين في تلك المناسبة."
+          "Saudi recalled setting Ahmad Shawqi’s poem for Eid in the illustrated feature “Eid and Art,” published by Al-Muntada on 28 August 1946.",
+          "تذكّر السعودي تلحين قصيدة أحمد شوقي للعيد في باب «العيد والفنّ»، المنشور في مجلة «المنتدى» بتاريخ ٢٨ آب ١٩٤٦."
         ],
         "sources": [
+          "https://www.nli.org.il/ar/newspapers/almuntada/1946/08/28/01/article/9/",
           "https://www.alaraby.co.uk/في-حجرة-التأليف-عن-الألحان-وما-يقف-وراءها"
         ]
       },

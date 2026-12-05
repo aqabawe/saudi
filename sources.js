@@ -40,6 +40,82 @@ window.sourceData = [
     "archiveItem": "radio-ensemble"
   },
   {
+    "kind": ["Period press", "صحافة معاصرة"],
+    "title": ["The Prince of the Violin", "أمير الكمنجة"],
+    "publisher": ["Filastin · 8 August 1929, p. 5", "فلسطين · ٨ آب ١٩٢٩، ص ٥"],
+    "note": [
+      "A contemporary notice naming Yahya alongside Sami al-Shawwa and Artin at Amman’s Philadelphia Hotel.",
+      "خبر معاصر يسمّي يحيى إلى جانب سامي الشوّا وأرتين في حفلة فندق فيلادلفيا بعمّان."
+    ],
+    "url": "https://www.nli.org.il/en/newspapers/falastin/1929/08/08/01/",
+    "archiveItem": "filastin-amman"
+  },
+  {
+    "kind": ["Period press", "صحافة معاصرة"],
+    "title": ["Yahya Saudi", "يحيى السعودي"],
+    "publisher": ["Mer’aat al-Sharq · 13 December 1930, p. 1", "مرآة الشرق · ١٣ كانون الأول ١٩٣٠، ص ١"],
+    "note": [
+      "A front-page arts profile written before the opening of Jerusalem Radio.",
+      "مقال في عمود «في عالم الفن» على الصفحة الأولى، نُشر قبل افتتاح إذاعة القدس."
+    ],
+    "url": "https://www.nli.org.il/ar/newspapers/meraatalsherk/1930/12/13/01/article/3/",
+    "archiveItem": "meraat-1930"
+  },
+  {
+    "kind": ["Period press", "صحافة معاصرة"],
+    "title": ["Yahya Saudi at the Palestine Broadcasting Service", "الأستاذ يحيى السعودي في محطة الإذاعة الفلسطينية"],
+    "publisher": ["Mer’aat al-Sharq · 11 April 1936, p. 3", "مرآة الشرق · ١١ نيسان ١٩٣٦، ص ٣"],
+    "note": [
+      "The paper corrected the singer’s name in its earlier report and relayed congratulations on Saudi’s radio performance.",
+      "صحّحت الصحيفة اسم المطرب في خبر سابق، وذكرت التهاني التي تلقّاها السعودي على غنائه في الإذاعة."
+    ],
+    "url": "https://www.nli.org.il/ar/newspapers/meraatalsherk/1936/04/11/01/article/8/",
+    "archiveItem": "meraat-1936"
+  },
+  {
+    "kind": ["Period press", "صحافة معاصرة"],
+    "title": ["Eid and Art", "العيد والفنّ"],
+    "publisher": ["Al-Muntada · 28 August 1946, p. 18", "المنتدى · ٢٨ آب ١٩٤٦، ص ١٨"],
+    "note": [
+      "The illustrated original includes Yahya’s portrait and his account of composing for Eid.",
+      "يضمّ التحقيق المصوّر صورة يحيى وحديثه عن التلحين للعيد."
+    ],
+    "url": "https://www.nli.org.il/ar/newspapers/almuntada/1946/08/28/01/article/9/",
+    "archiveItem": "al-muntada-eid"
+  },
+  {
+    "kind": ["Memoir", "مذكرات"],
+    "title": ["The radio ensemble in 1936", "فرقة الإذاعة سنة ١٩٣٦"],
+    "publisher": ["Wasif Jawhariyya · Mandate Jerusalem in the Jawhariyya Memoirs, vol. 2, p. 297", "واصف جوهرية · القدس الانتدابية في المذكرات الجوهرية، ج ٢، ص ٢٩٧"],
+    "note": [
+      "Jawhariyya recalls Yahya’s path from shoemaking to leading the string ensemble and credits him with helping several musicians develop.",
+      "يتذكّر جوهرية انتقال يحيى من صناعة الأحذية إلى رئاسة الفرقة الوترية، ويذكر فضله في صقل مهارات عدد من العازفين."
+    ],
+    "url": "https://najafdesertlibrary.com/book/القدس-العثمانية-في-المذكرات-الجوهرية/v/2/p/297"
+  },
+  {
+    "kind": ["Recording", "تسجيل"],
+    "title": ["Kam Laylatin Mana‘a al-Gharamu Manami", "كم ليلة منع الغرام منامي"],
+    "publisher": ["Baidaphon B 090945 · Nawa transfer, 2023", "بيضافون B 090945 · رقمنة نوى، ٢٠٢٣"],
+    "note": [
+      "Nawa’s transfer preserves the first side of the disc. The label spells the singer’s name Yahia El Sououdi.",
+      "يحفظ تسجيل نوى الوجه الأول من الأسطوانة، ويحمل ملصقها اسم المطرب بالحروف اللاتينية Yahia El Sououdi."
+    ],
+    "url": "https://www.youtube.com/watch?v=eFmMvJh8GK4",
+    "archiveItem": "kam-leilatin"
+  },
+  {
+    "kind": ["Interview", "حوار"],
+    "title": ["Exploring Palestine’s Musical Heritage Before 1948", "استكشاف التراث الموسيقي الفلسطيني قبل عام ١٩٤٨"],
+    "publisher": ["NO NIIN · Shayma Nader and Miia Laine, 2024", "مجلة NO NIIN · شيماء نادر وميا لاين، ٢٠٢٤"],
+    "note": [
+      "The interview reproduces a photograph of side one of Yahya’s Baidaphon pressing B 090945 and links to the Nawa transfer.",
+      "ينشر الحوار صورة الوجه الأول لأسطوانة يحيى من بيضافون B 090945، ويتيح الوصول إلى تسجيل نوى."
+    ],
+    "url": "https://no-niin.com/issue-25/exploring-palestines-musical-heritage-before-1948-an-interview-with-nader-jalal/index.html",
+    "archiveItem": "kam-leilatin"
+  },
+  {
     "kind": [
       "Period press",
       "صحافة معاصرة"

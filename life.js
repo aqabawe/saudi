@@ -24,10 +24,16 @@
       sources:[source("Al-Ma‘rifa · Sayed Ali Ismail, pp. 127, 131", "المعرفة · سيد علي إسماعيل، ص ١٢٧ و١٣١", "https://syrbook.gov.sy/wp-content/uploads/2023/08/Book714-715.pdf#page=127"),source("Filastin · 8 August 1929 issue","جريدة فلسطين · عدد ٨ آب ١٩٢٩","https://www.nli.org.il/en/newspapers/falastin/1929/08/08/01/")]
     },
     {
+      date:["13 December 1930","١٣ كانون الأول ١٩٣٠"],
+      title:["A young singer in the Jerusalem press","مطرب شاب في الصحافة المقدسية"],
+      body:["Mer’aat al-Sharq put Yahya on its front page in the arts column. The profile describes a young singer already sought out by other musicians and singles out the adwar and Andalusian muwashshahat for which he had become known.","أفردت «مرآة الشرق» ليحيى مقالاً في صفحتها الأولى ضمن عمود «في عالم الفن». ووصفته بأنه مطرب شاب يرجع إليه أهل الموسيقى، وقد اشتهر بينهم بأدواره وموشحاته الأندلسية."],
+      sources:[source("Mer’aat al-Sharq · front-page profile","مرآة الشرق · مقال الصفحة الأولى","https://www.nli.org.il/ar/newspapers/meraatalsherk/1930/12/13/01/article/3/")]
+    },
+    {
       date:["1936","١٩٣٦"],
       title:["Leading an ensemble at Jerusalem Radio","على رأس فرقة إذاعة القدس"],
-      body:["When the Palestine Broadcasting Service opened, Yahya helped form its Arabic music ensemble. He led it for twelve years. Among the musicians at his side were Ibrahim Abd al-Aal on qanun, Basil Sarweh on riq and Michel Awad on violin. Their repertoire included vocal works by Sayed Darwish.","مع افتتاح دار الإذاعة الفلسطينية، شارك يحيى في تأسيس فرقتها للموسيقى الشرقية وتولّى قيادتها اثنتي عشرة سنة. ومن رفاقه فيها إبراهيم عبد العال على القانون، وباسيل سروة على الرقّ، وميشيل عوض على الكمان. وكان من جملة ما قدّموه أدوارٌ لسيد درويش."],
-      sources:[qattan,enc]
+      body:["When the Palestine Broadcasting Service opened, Yahya helped form its Arabic music ensemble. He led it for twelve years. Among the musicians at his side were Ibrahim Abd al-Aal on qanun, Basil Sarweh on riq and Michel Awad on violin. Their repertoire included vocal works by Sayed Darwish. The Jerusalem musician Wasif Jawhariyya remembered that Yahya helped several colleagues develop as players, especially the oud player Iskandar al-Fallas.","مع افتتاح دار الإذاعة الفلسطينية، شارك يحيى في تأسيس فرقتها للموسيقى الشرقية وتولّى قيادتها اثنتي عشرة سنة. ومن رفاقه فيها إبراهيم عبد العال على القانون، وباسيل سروة على الرقّ، وميشيل عوض على الكمان. وكان من جملة ما قدّموه أدوارٌ لسيد درويش. وذكر الموسيقي المقدسي واصف جوهرية فضل يحيى في صقل مهارات عدد من العازفين، وخصّ منهم عازف العود إسكندر الفلاس."],
+      sources:[qattan,enc,source("Wasif Jawhariyya · memoirs, vol. 2, p. 297","واصف جوهرية · المذكرات، ج ٢، ص ٢٩٧","https://najafdesertlibrary.com/book/القدس-العثمانية-في-المذكرات-الجوهرية/v/2/p/297"),source("Mer’aat al-Sharq · 11 April 1936","مرآة الشرق · ١١ نيسان ١٩٣٦","https://www.nli.org.il/ar/newspapers/meraatalsherk/1936/04/11/01/article/8/")]
     },
     {
       date:["April 1939","نيسان ١٩٣٩"],
@@ -48,10 +54,10 @@
       sources:[source("Ahmad Aziz’s account · Al-Jafra interviews","رواية أحمد عزيز · حوارات الجفرا","https://ajalia.com/article/49")]
     },
     {
-      date:["1946","١٩٤٦"],
+      date:["28 August 1946","٢٨ آب ١٩٤٦"],
       title:["What Eid gave the composer","ماذا كان العيد يعني للملحّن؟"],
-      body:["The Palestinian magazine Al-Muntada asked musicians how a holiday affected their composing. In Hamza al-Buheisi’s account of the interview, Yahya said that the joy of Eid often brought out his best melodies. He named Wulida al-Huda as a piece he had set for the occasion.","سألت مجلة «المنتدى» الفلسطينية عدداً من الموسيقيين عن أثر العيد في ألحانهم. وبحسب ما نقله حمزة البحيصي عن ذلك الحوار، كان السعودي يرى أن فرحة العيد تبعث فيه الرغبة في التلحين، وأن من أوفق ألحانه ما وضعه في العيد. وذكر قصيدة «وُلِد الهدى» مثالاً على ما لحّنه للمناسبة."],
-      sources:[source("Hamza al-Buheisi · Al-Araby Al-Jadeed","حمزة البحيصي · العربي الجديد","https://www.alaraby.co.uk/في-حجرة-التأليف-عن-الألحان-وما-يقف-وراءها")]
+      body:["In Al-Muntada’s illustrated feature on Eid, Yahya said that the joy of the approaching holiday put him in the mood to take up his oud and compose. He named his setting of Ahmad Shawqi’s Wulida al-Huda as one that had found particular success. The magazine printed his portrait beside his answer.","قال يحيى في باب «العيد والفنّ» من مجلة «المنتدى» إنّ فرحة اقتراب العيد تدفعه إلى تناول عوده والتلحين. وذكر أن تلحينه قصيدة أحمد شوقي «وُلِد الهدى» لاقى نجاحاً كبيراً. ونشرت المجلة صورته إلى جوار إجابته."],
+      sources:[source("Al-Muntada · original interview, p. 18","المنتدى · الحوار الأصلي، ص ١٨","https://www.nli.org.il/ar/newspapers/almuntada/1946/08/28/01/article/9/"),source("Hamza al-Buheisi · Al-Araby Al-Jadeed","حمزة البحيصي · العربي الجديد","https://www.alaraby.co.uk/في-حجرة-التأليف-عن-الألحان-وما-يقف-وراءها")]
     },
     {
       date:["1948","١٩٤٨"],

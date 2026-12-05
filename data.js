@@ -113,6 +113,91 @@ window.baseItems = [
     "source": "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300"
   },
   {
+    "id": "filastin-amman",
+    "kind": "document",
+    "image": "filastin-amman-1929-notice.jpg",
+    "download": "filastin-amman-1929-page-5.pdf",
+    "imageViews": [
+      ["filastin-amman-1929-notice.jpg", ["Concert notice", "خبر الحفلة"]],
+      ["filastin-amman-1929-page-5.jpg", ["Full newspaper page 5", "الصفحة ٥ كاملة"]]
+    ],
+    "title": ["Three musicians at Amman’s Philadelphia Hotel", "ثلاثة موسيقيين في فندق فيلادلفيا بعمّان"],
+    "date": ["8 August 1929", "٨ آب ١٩٢٩"],
+    "credit": [
+      "Filastin, p. 5 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "جريدة فلسطين، ص ٥ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، jrayed.nli.org.il، أسسته المكتبة الوطنية الإسرائيلية"
+    ],
+    "text": [
+      "Under the headline “Prince of the Violin,” Filastin reports that Sami al-Shawwa went to Amman to give a series of concerts. It names Yahya Efendi al-Saudi and Artin Efendi, the santur player, as his partners for the first concert, at the Philadelphia Hotel on 5 August.",
+      "تحت عنوان «أمير الكمنجة»، تذكر جريدة «فلسطين» أن سامي الشوّا سافر إلى عمّان لإحياء عدة حفلات، وتسمّي يحيى أفندي السعودي وأرتين أفندي السنطورجي شريكين له في الحفلة الأولى بفندق فيلادلفيا يوم ٥ آب."
+    ],
+    "source": "https://www.nli.org.il/en/newspapers/falastin/1929/08/08/01/"
+  },
+  {
+    "id": "meraat-1930",
+    "kind": "document",
+    "image": "meraat-al-sharq-1930-profile.jpg",
+    "download": "meraat-al-sharq-1930-12-13-page-1.pdf",
+    "imageViews": [
+      ["meraat-al-sharq-1930-profile.jpg", ["Headline and opening", "عنوان المقال ومطلعه"]],
+      ["meraat-al-sharq-1930-page-1.jpg", ["Full front page", "الصفحة الأولى كاملة"]]
+    ],
+    "title": ["A front-page profile before the radio years", "يحيى السعودي على الصفحة الأولى قبل سنوات الإذاعة"],
+    "date": ["13 December 1930", "١٣ كانون الأول ١٩٣٠"],
+    "credit": [
+      "Mer’aat al-Sharq, no. 761, p. 1 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "مرآة الشرق، العدد ٧٦١، ص ١ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، jrayed.nli.org.il، أسسته المكتبة الوطنية الإسرائيلية"
+    ],
+    "text": [
+      "Six years before Jerusalem Radio opened, the newspaper’s arts column profiled Yahya as a young singer already known among musicians for his adwar and Andalusian muwashshahat. The writer admired his ear for melody and his command of his voice.",
+      "قبل افتتاح إذاعة القدس بست سنوات، أفردت «مرآة الشرق» ليحيى مقالاً في عمود «في عالم الفن». وأشادت بأذنه الموسيقية وتمكّنه من صوته، وذكرت أنه اشتهر بين الموسيقيين بأدواره وموشحاته الأندلسية."
+    ],
+    "source": "https://www.nli.org.il/ar/newspapers/meraatalsherk/1930/12/13/01/article/3/"
+  },
+  {
+    "id": "meraat-1936",
+    "kind": "document",
+    "image": "meraat-al-sharq-1936-correction.jpg",
+    "download": "meraat-al-sharq-1936-04-11-page-3.pdf",
+    "imageViews": [
+      ["meraat-al-sharq-1936-correction.jpg", ["Printed correction", "التصويب المنشور"]],
+      ["meraat-al-sharq-1936-page-3.jpg", ["Full newspaper page 3", "الصفحة ٣ كاملة"]]
+    ],
+    "title": ["A radio credit corrected in print", "تصويب في الصحافة حول غناء يحيى في الإذاعة"],
+    "date": ["11 April 1936", "١١ نيسان ١٩٣٦"],
+    "credit": [
+      "Mer’aat al-Sharq, p. 3 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "مرآة الشرق، ص ٣ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، jrayed.nli.org.il، أسسته المكتبة الوطنية الإسرائيلية"
+    ],
+    "text": [
+      "Days after the Palestine Broadcasting Service opened, the paper corrected its previous issue, which had mistakenly printed al-Lababidi’s name for a performance sung by Yahya Saudi. It also reported that friends had sent Saudi telegrams congratulating him on his singing.",
+      "بعد أيام من افتتاح الإذاعة الفلسطينية، صحّحت «مرآة الشرق» خطأً في عددها السابق، إذ كانت قد أوردت اسم اللبابيدي في خبر وصلة غنّاها يحيى السعودي. وأضافت أن أصدقاء السعودي بعثوا إليه ببرقيات تهنئة بنجاحه في الغناء."
+    ],
+    "source": "https://www.nli.org.il/ar/newspapers/meraatalsherk/1936/04/11/01/article/8/"
+  },
+  {
+    "id": "al-muntada-eid",
+    "kind": "document",
+    "image": "al-muntada-1946-interview.jpg",
+    "download": "al-muntada-1946-page-18.pdf",
+    "imageAlt": ["Yahya Saudi’s portrait and his answer about composing for Eid in Al-Muntada", "صورة يحيى السعودي وإجابته عن التلحين للعيد في مجلة المنتدى"],
+    "imageViews": [
+      ["al-muntada-1946-interview.jpg", ["Yahya’s portrait and interview", "صورة يحيى وإجابته"]],
+      ["al-muntada-1946-page-18.jpg", ["Full magazine page 18", "الصفحة ١٨ كاملة"]]
+    ],
+    "title": ["Yahya on composing for Eid", "يحيى السعودي يتحدث عن ألحان العيد"],
+    "date": ["28 August 1946", "٢٨ آب ١٩٤٦"],
+    "credit": [
+      "Al-Muntada, p. 18 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "مجلة المنتدى، ص ١٨ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، jrayed.nli.org.il، أسسته المكتبة الوطنية الإسرائيلية"
+    ],
+    "text": [
+      "The illustrated feature “Eid and Art” asked musicians from Palestine and Egypt how the holiday affected their music. Beside his portrait, Yahya describes reaching for his oud as Eid drew near and names his setting of Ahmad Shawqi’s Wulida al-Huda as one of his successes.",
+      "في باب «العيد والفنّ»، سألت «المنتدى» فنانين من فلسطين ومصر عن أثر العيد في موسيقاهم. ونشرت صورة يحيى إلى جوار إجابته، وفيها يذكر أنه كان يتناول عوده للتلحين عندما يشعر باقتراب العيد، ويعدّ تلحينه قصيدة أحمد شوقي «وُلِد الهدى» من ألحانه التي لاقت نجاحاً."
+    ],
+    "source": "https://www.nli.org.il/ar/newspapers/almuntada/1946/08/28/01/article/9/"
+  },
+  {
     "id": "filastin",
     "kind": "document",
     "image": "filastin-evening-programme-1940-01-04.jpg",

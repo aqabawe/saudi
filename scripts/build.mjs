@@ -85,7 +85,7 @@ function structuredData(page, language, title, description) {
     "@type": "Person",
     "@id": `${origin}/#yahya-saudi`,
     name: personName[language === "ar" ? 1 : 0],
-    alternateName: [language === "ar" ? personName[0] : personName[1], "Yehya Saoudi", "Yahia El Saoudi"],
+    alternateName: [language === "ar" ? personName[0] : personName[1], "Yehya Saoudi", "Yahia El Saoudi", "Yahia El Sououdi", "يحي السعودي"],
     url: pageURL("life", language),
     image: portrait,
   };

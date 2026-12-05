@@ -80,6 +80,36 @@ window.mediaData = [
     "sourceCredit": "baraa alsayed"
   },
   {
+    "id": "kam-leilatin",
+    "kind": "recording",
+    "role": "voice",
+    "title": ["Kam Laylatin Mana‘a al-Gharamu Manami", "كم ليلة منع الغرام منامي"],
+    "date": ["Side 1 · 3 min 6 sec · Published online 2023", "الوجه الأول · ٣ دقائق و٦ ثوانٍ · نُشر رقمياً سنة ٢٠٢٣"],
+    "credit": [
+      "Yahya Saudi · Baidaphon · digitized by Nawa",
+      "غناء يحيى السعودي · بيضافون · رقمنة مؤسسة نوى"
+    ],
+    "text": [
+      "Yahya sings on the first side of this Baidaphon disc. The label gives his name as “Yahia El Sououdi,” the short title as “Kam leilatin,” and the catalogue number as B 090945. Nawa published the transfer for Nader Jalal’s study of early Palestinian recordings. The original pressing date is unknown.",
+      "يغنّي يحيى على الوجه الأول من أسطوانة بيضافون. ويظهر على الملصق اسم المطرب بالحروف اللاتينية Yahia El Sououdi، والعنوان المختصر Kam leilatin، ورقم الفهرس B 090945. نشرت مؤسسة نوى هذا التسجيل مع دراسة نادر جلال عن التسجيلات الفلسطينية الأولى. ولا يُعرف تاريخ طبع الأسطوانة."
+    ],
+    "source": "https://www.youtube.com/watch?v=eFmMvJh8GK4",
+    "video": "eFmMvJh8GK4",
+    "art": "shellac",
+    "image": "baidaphon-b090945.jpg",
+    "download": "baidaphon-b090945.jpg",
+    "ref": "B 090945",
+    "mediaFile": "kam-leilatin.mp4",
+    "sourceCredit": "NAWA مؤسسة نوى للتنمية الثقافية",
+    "more": [
+      [
+        "Label photograph published with Nader Jalal’s interview",
+        "صورة ملصق الأسطوانة المنشورة مع حوار نادر جلال",
+        "https://no-niin.com/issue-25/exploring-palestines-musical-heritage-before-1948-an-interview-with-nader-jalal/index.html"
+      ]
+    ]
+  },
+  {
     "id": "bilad-al-hijaz",
     "kind": "recording",
     "role": "voice",
