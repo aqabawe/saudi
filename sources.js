@@ -16,7 +16,8 @@ window.sourceData = [
       "The catalogue identifies Yahya, seated at far left, as singer and oud player. The negative is dated between 1936 and 1946. Image LC-DIG-matpc-14326.",
       "يسمّي الفهرس يحيى السعودي مطرباً وعازف عود، وهو أول الجالسين من اليسار. يؤرَّخ السالب بين ١٩٣٦ و١٩٤٦، ورقمه LC-DIG-matpc-14326."
     ],
-    "url": "https://www.loc.gov/item/2019704532/"
+    "url": "https://www.loc.gov/item/2019704532/",
+    "archiveItem": "radio-ensemble"
   },
   {
     "kind": [
@@ -35,7 +36,8 @@ window.sourceData = [
       "Identifies the musicians and instruments in the Matson ensemble photograph and dates the sitting to around 1940.",
       "يعرّف بالعازفين وآلاتهم في صورة فرقة الإذاعة من مجموعة ماتسون، ويرجّح التقاطها نحو سنة ١٩٤٠."
     ],
-    "url": "https://www.jerusalemstory.com/en/photo/sounds-jerusalem"
+    "url": "https://www.jerusalemstory.com/en/photo/sounds-jerusalem",
+    "archiveItem": "radio-ensemble"
   },
   {
     "kind": [
@@ -54,7 +56,8 @@ window.sourceData = [
       "The evening radio schedule advertised Yahya and the Arabic ensemble at 7:10 p.m. A scan of the newspaper can be read in the viewer.",
       "أعلن برنامج المساء عن حفلة غنائية ليحيى السعودي وفرقة الإذاعة العربية في السابعة وعشر دقائق. يتيح الأرشيف تصفّح صورة العدد."
     ],
-    "url": "https://www.nli.org.il/en/newspapers/falastin/1940/01/04/01/?e=-------en-20--1--img-txIN%7CtxTI--------------1"
+    "url": "https://www.nli.org.il/en/newspapers/falastin/1940/01/04/01/?e=-------en-20--1--img-txIN%7CtxTI--------------1",
+    "archiveItem": "filastin"
   },
   {
     "kind": [
@@ -73,7 +76,8 @@ window.sourceData = [
       "The Nablus issue includes photographs of radio musicians, among them Yahya. The archive offers the complete magazine as a scan.",
       "يتضمّن العدد المخصّص لنابلس صوراً لفنّاني الإذاعة وبينهم يحيى السعودي. يتيح الأرشيف تصفّح المجلة كاملة."
     ],
-    "url": "https://www.nli.org.il/en/newspapers/hunaalquds/1940/07/21/01"
+    "url": "https://www.nli.org.il/en/newspapers/hunaalquds/1940/07/21/01",
+    "archiveItem": "huna"
   },
   {
     "kind": [
@@ -92,7 +96,8 @@ window.sourceData = [
       "Figure 6 reproduces an illustrated advertisement for the April 1939 Egyptian broadcasts. Its caption identifies Yahya among six visiting musicians.",
       "يعيد الشكل السادس نشر إعلان مصوّر عن حفلات الإذاعة المصرية في نيسان ١٩٣٩. ويعرّف التعليق بيحيى السعودي ضمن ستة موسيقيين قدموا من فلسطين."
     ],
-    "url": "https://doi.org/10.1080/0377919X.2024.2393046"
+    "url": "https://doi.org/10.1080/0377919X.2024.2393046",
+    "archiveItem": "cairo"
   },
   {
     "kind": [
@@ -111,7 +116,8 @@ window.sourceData = [
       "A biography written in Yahya’s lifetime. The original printed pages describe his training, Jerusalem ensemble and compositions. Digitized from the Columbia University Libraries copy.",
       "ترجمة كُتبت في حياة السعودي وتعرض لتعلّمه وفرقته في القدس ومؤلفاته. النسخة المصوّرة من مقتنيات مكتبات جامعة كولومبيا."
     ],
-    "url": "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300"
+    "url": "https://sites.dlib.nyu.edu/viewer/books/columbia_aco001058/300",
+    "archiveItem": "jundi-page"
   },
   {
     "kind": [
@@ -149,7 +155,8 @@ window.sourceData = [
       "On printed pages 94–104, Nazek recalls meeting Yahya in Amman, lists 22 works and includes scores. He gives Amman as the place of death and Jerusalem as the burial place.",
       "في الصفحات المطبوعة ٩٤–١٠٤، يستعيد نازك لقاءه بالسعودي في عمّان ويسرد اثنين وعشرين عملاً ويرفق مدوّنات موسيقية. ويذكر أنه توفي في عمّان ودُفن في القدس."
     ],
-    "url": "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=94"
+    "url": "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=94",
+    "archiveItem": "nazek"
   },
   {
     "kind": [
@@ -187,7 +194,8 @@ window.sourceData = [
       "An artist profile with a portrait, dates for the Damascus institute and an explicit caution about the chronology of the Rawhi al-Khammash story.",
       "بطاقة فنّان فيها صورة شخصية وتواريخ تعيينه في المعهد وعمله فيه. وتنبّه المؤسسة إلى الإشكال الزمني في رواية تعلّمه على روحي الخمّاش."
     ],
-    "url": "https://www.amar-foundation.org/ar/artists/يحيى-السعودي/"
+    "url": "https://www.amar-foundation.org/ar/artists/يحيى-السعودي/",
+    "archiveItem": "amar-portrait"
   },
   {
     "kind": [
@@ -320,7 +328,8 @@ window.sourceData = [
       "Illustrates the maqam with Yahya’s composition performed by the Palestinian National Arabic Orchestra under Ramzi Aburedwan.",
       "من أمثلة المقام موشّح السعودي «أنشدي يا صبا» في أداء الفرقة الوطنية الفلسطينية للموسيقى العربية بقيادة رمزي أبو رضوان."
     ],
-    "url": "https://www.maqamworld.com/en/maqam/bastanikar.php"
+    "url": "https://www.maqamworld.com/en/maqam/bastanikar.php",
+    "archiveItem": "anshidi-ya-saba-maqamworld"
   },
   {
     "kind": [
@@ -339,7 +348,8 @@ window.sourceData = [
       "The listening example credits Yahya with the music and Hassan al-Haffar with the singing.",
       "يورد الموقع الموشّح ضمن أمثلة النهاوند وينسب اللحن إلى يحيى السعودي والغناء إلى حسن الحفّار."
     ],
-    "url": "https://www.maqamworld.com/en/maqam/nahawand.php"
+    "url": "https://www.maqamworld.com/en/maqam/nahawand.php",
+    "archiveItem": "hat-isqiniha-haffar"
   },
   {
     "kind": [
@@ -396,7 +406,8 @@ window.sourceData = [
       "The foundation describes this programme as a biographical broadcast with excerpts in Saudi’s voice. Its studio cover image can be traced to the Matson Collection.",
       "تعرّف المؤسسة بالبرنامج بوصفه تسجيلاً إذاعياً عن حياته تتخلّله مقاطع غنائية بصوته. وصورة الاستوديو التي اختارتها لغلافه محفوظة في مجموعة ماتسون."
     ],
-    "url": "https://www.youtube.com/watch?v=P8kDHYDv7BA"
+    "url": "https://www.youtube.com/watch?v=P8kDHYDv7BA",
+    "archiveItem": "taraddud"
   },
   {
     "kind": [
@@ -434,7 +445,8 @@ window.sourceData = [
       "The photographed label preserves the spelling Yahia El Saoudi and the catalogue number B 090866 for side one.",
       "يحفظ ملصق الأسطوانة اسم المطرب بصيغة Yahia El Saoudi ورقم فهرس الوجه الأول B 090866."
     ],
-    "url": "https://www.youtube.com/watch?v=nOkKt2ig-iY"
+    "url": "https://www.youtube.com/watch?v=nOkKt2ig-iY",
+    "archiveItem": "dawam-al-hal"
   },
   {
     "kind": [

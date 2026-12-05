@@ -518,6 +518,10 @@ header {
 .thumb.photo-jundi-portrait img {
   object-position: 50% 25%;
 }
+.thumb.photo-huna img,
+.thumb.photo-nazek img {
+  object-position: top;
+}
 .thumb.score {
   background: #c6b79c url(assets/grain.png);
 }

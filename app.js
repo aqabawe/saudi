@@ -192,7 +192,7 @@ function cover(x, full = false) {
       '<img src="' +
       asset(x.image) +
       '" alt="' +
-      (full ? esc(t(x.title)) : "") +
+      (full ? esc(t(x.imageAlt ?? x.title)) : "") +
       '" loading="' +
       (full ? "eager" : "lazy") +
       '">'
@@ -490,8 +490,7 @@ function workLinks(x) {
           domain.replace(/^www\./, ""),
         ];
       const playHere = recording
-        ? '<a href="' + route("collection", { item: recording.id }) + '">' +
-          tr("Play in the archive", "استمع في الأرشيف") + "</a>"
+        ? archiveLink(recording.id, tr("Play in the archive", "استمع في الأرشيف"))
         : "";
       return playHere + external(url, t(label));
     })
@@ -557,6 +556,9 @@ function works() {
     '</div><div class="groups" id="work-content">' + html + '</div></div>'
   );
 }
+function archiveLink(item, label) {
+  return '<a href="' + route("collection", { item }) + '">' + esc(label) + "</a>";
+}
 function sources() {
   return (
     '<div class="wrap">' +
@@ -581,6 +583,7 @@ function sources() {
           '</h2><p class="annotation">' +
           esc(t(x.note)) +
           '</p><div class="refrow">' +
+          (x.archiveItem ? archiveLink(x.archiveItem, tr("Open in the archive", "افتح في الأرشيف")) : "") +
           external(x.url, tr("Consult source", "اطّلع على المصدر")) +
           "</div></div></article>",
       )
@@ -608,6 +611,9 @@ function renderItem(dlg, x) {
   const el = document.getElementById("dialog-content");
   const mediaURL = x.mediaFile ? asset("media", x.mediaFile) : "";
   const isVideo = x.mediaFile?.endsWith(".mp4");
+  const scanLabel = x.download?.endsWith(".pdf")
+    ? tr("Download scan (PDF)", "نزّل النسخة المرقمنة (PDF)")
+    : tr("Download full scan", "نزّل النسخة المرقمنة كاملة");
   const mediaTitle = esc(t(x.title));
   let media = x.image ? '<div class="viewer">' + cover(x, true) + "</div>" : "";
   if (isVideo) {
@@ -628,15 +634,14 @@ function renderItem(dlg, x) {
       tr("Play recording", "شغّل التسجيل") +
       "</button></div>";
   }
-  if (x.id === "radio-ensemble")
+  if (x.imageViews)
     media +=
       '<div class="zoom-switch" role="group" aria-label="' +
-      tr("Photograph views", "خيارات عرض الصورة") +
-      '"><button data-zoom="ensemble.jpg" aria-pressed="true">' +
-      tr("Full ensemble", "الفرقة كاملة") +
-      '</button><button data-zoom="yahya-oud.jpg" aria-pressed="false">' +
-      tr("Yahya with his oud", "يحيى مع عوده") +
-      "</button></div>";
+      tr("Image views", "خيارات عرض الصورة") + '">' +
+      x.imageViews.map(([file, caption]) =>
+        '<button type="button" data-zoom="' + esc(file) + '" aria-pressed="' +
+        String(file === x.image) + '">' + esc(t(caption)) + "</button>",
+      ).join("") + "</div>";
   const sourceLabel = x.video
     ? tr("Open on YouTube", "افتح في يوتيوب")
     : x.kind === "recording" || x.kind === "film"
@@ -668,7 +673,7 @@ function renderItem(dlg, x) {
     (x.download
       ? '<a class="btn" href="' + asset(x.download) + '" download>' +
         icon("down") +
-        tr("Download full scan", "نزّل النسخة المرقمنة كاملة") +
+        scanLabel +
         "</a>"
       : "") +
     external(x.source, sourceLabel, "btn ghost") +
@@ -678,7 +683,11 @@ function renderItem(dlg, x) {
       : "") +
     (x.more
       ? '<div class="refrow extra">' +
-        x.more.map((s) => external(s[2], t(s))).join("") +
+        x.more.map((s) => {
+          const recording = all.find((item) => item.source === s[2] && item.mediaFile && item.id !== x.id);
+          return (recording ? archiveLink(recording.id, tr("Play in the archive", "استمع في الأرشيف")) : "") +
+            external(s[2], t(s));
+        }).join("") +
         "</div>"
       : "") +
     (x.ref ? '<div class="tally extra">' + esc(x.ref) + "</div>" : "") +

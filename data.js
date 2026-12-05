@@ -4,6 +4,10 @@ window.baseItems = [
     "kind": "photo",
     "image": "ensemble.jpg",
     "download": "loc-matpc-14326.jpg",
+    "imageViews": [
+      ["ensemble.jpg", ["Full ensemble", "الفرقة كاملة"]],
+      ["yahya-oud.jpg", ["Yahya with his oud", "يحيى مع عوده"]]
+    ],
     "title": [
       "The Jerusalem radio ensemble",
       "فرقة إذاعة القدس"
@@ -34,6 +38,7 @@ window.baseItems = [
     "id": "zalimi-score",
     "kind": "document",
     "image": "score-zalimi.jpg",
+    "download": "score-zalimi-full.jpg",
     "art": "score",
     "title": [
       "Ya Zalimi Haqqan",
@@ -64,6 +69,7 @@ window.baseItems = [
     "id": "sallam-score",
     "kind": "document",
     "image": "score-sallam.jpg",
+    "download": "score-sallam-full.jpg",
     "art": "score",
     "title": [
       "Sallam Allah",
@@ -109,10 +115,15 @@ window.baseItems = [
   {
     "id": "filastin",
     "kind": "document",
-    "art": "type",
-    "cover": [
-      "Filastin",
-      "فلسطين"
+    "image": "filastin-evening-programme-1940-01-04.jpg",
+    "download": "filastin-4267-1940-01-04.pdf",
+    "imageAlt": [
+      "Filastin radio listings naming Yahya Saudi at 7:10 p.m. on 4 January 1940",
+      "برنامج الإذاعة في جريدة فلسطين، وفيه حفلة يحيى السعودي الساعة السابعة وعشر دقائق مساء ٤ كانون الثاني ١٩٤٠"
+    ],
+    "imageViews": [
+      ["filastin-evening-programme-1940-01-04.jpg", ["Evening listing", "برنامج المساء"]],
+      ["filastin-1940-01-04-page-2.jpg", ["Full newspaper page 2", "الصفحة ٢ كاملة"]]
     ],
     "title": [
       "An evening on the air",
@@ -123,8 +134,8 @@ window.baseItems = [
       "٤ كانون الثاني ١٩٤٠"
     ],
     "credit": [
-      "Filastin newspaper · issue 4267",
-      "صحيفة فلسطين · العدد ٤٢٦٧"
+      "Filastin, issue 4267, p. 2 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "صحيفة فلسطين، العدد ٤٢٦٧، ص ٢ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، أسسته المكتبة الوطنية الإسرائيلية"
     ],
     "text": [
       "The evening listings give Saudi and the Arabic radio ensemble the 7:10 p.m. slot. At 7:30 the news and weather followed. Andrea Stanton transcribes the schedule in her history of Palestine Radio.",
@@ -142,9 +153,16 @@ window.baseItems = [
   {
     "id": "huna",
     "kind": "document",
-    "cover": [
-      "Huna al-Quds",
-      "هنا القدس"
+    "image": "huna-al-quds-14-page-12.jpg",
+    "download": "huna-al-quds-14-1940-07-21.pdf",
+    "imageAlt": [
+      "Page 12 of Huna al-Quds showing Yahya Saudi’s portrait in the upper left",
+      "الصفحة ١٢ من مجلة هنا القدس وفي أعلى اليسار صورة يحيى السعودي"
+    ],
+    "imageViews": [
+      ["huna-al-quds-14-page-12.jpg", ["Page 12 with Yahya", "الصفحة ١٢ وفيها صورة يحيى"]],
+      ["huna-al-quds-14-page-13.jpg", ["Page 13", "الصفحة ١٣"]],
+      ["huna-panel.jpg", ["Detail from Dooz", "مقتطف من دوز"]]
     ],
     "title": [
       "The musicians of Huna al-Quds",
@@ -155,15 +173,14 @@ window.baseItems = [
       "٢١ تموز ١٩٤٠"
     ],
     "credit": [
-      "Huna al-Quds magazine · issue 14",
-      "مجلة هنا القدس · العدد ١٤"
+      "Huna al-Quds, issue 14, pp. 12–13 · Jrayed: Arabic Newspapers of Ottoman and Mandatory Palestine, jrayed.nli.org.il, founded by the National Library of Israel",
+      "مجلة هنا القدس، العدد ١٤، ص ١٢–١٣ · جرايد، أرشيف الصحف العربية من فلسطين العثمانية والانتدابية، أسسته المكتبة الوطنية الإسرائيلية"
     ],
     "text": [
-      "Six musicians appear in this detail from the magazine’s illustrated feature. The two-page feature also lists Yahya as ensemble leader. His name belongs to the wider feature; this detail shows colleagues including Muhammad Ghazi and Ruhi al-Khammash.",
-      "ستة من موسيقيي الإذاعة في جزء من ملف مصوّر امتدّ على صفحتين ورد فيهما اسم يحيى رئيساً للتخت الموسيقي. وتظهر في هذه اللقطة صور عدد من زملائه، منهم محمد غازي وروحي الخماش."
+      "Yahya appears at the upper left of page 12, where the caption identifies him as singer, composer and ensemble leader. Page 13 shows colleagues including Muhammad Ghazi and Ruhi al-Khammash. Dooz reproduced a detail from that page.",
+      "يظهر يحيى في أعلى يسار الصفحة ١٢، ويعرّفه التعليق بأنه مطرب وملحّن ورئيس التخت. وتظهر في الصفحة ١٣ صور زملائه، ومنهم محمد غازي وروحي الخماش. وأعاد موقع دوز نشر جزء من تلك الصفحة."
     ],
     "source": "https://www.nli.org.il/en/newspapers/hunaalquds/1940/07/21/01",
-    "image": "huna-panel.jpg",
     "more": [
       [
         "Reproduced magazine panel",
@@ -175,10 +192,11 @@ window.baseItems = [
   {
     "id": "cairo",
     "kind": "document",
-    "art": "type",
-    "cover": [
-      "Egyptian Radio",
-      "الراديو المصري"
+    "image": "cairo-radio-advertisement-1939.jpg",
+    "download": "cairo-radio-advertisement-1939.jpg",
+    "imageAlt": [
+      "Egyptian Radio Magazine advertisement showing six musicians, including Yahya Saudi at top centre and Mari Akkawi at top left",
+      "إعلان من مجلة الراديو المصري يضمّ صور ستة موسيقيين، منهم يحيى السعودي في أعلى الوسط وماري عكاوي في أعلى اليسار"
     ],
     "title": [
       "An invitation to Cairo’s airwaves",
@@ -189,8 +207,8 @@ window.baseItems = [
       "٢٥ آذار ١٩٣٩"
     ],
     "credit": [
-      "Egyptian Radio Magazine · reproduced by Loab Hammoud",
-      "مجلة الراديو المصري · نقلها لؤاب حمود"
+      "Egyptian Radio Magazine, 1939 · Loab Hammoud’s collection · Figure 6, Journal of Palestine Studies",
+      "مجلة الراديو المصري، ١٩٣٩ · مجموعة لؤاب حمود · الشكل ٦، مجلة الدراسات الفلسطينية"
     ],
     "text": [
       "An Egyptian radio advertisement introduced Palestinian musicians scheduled to appear in Cairo that April. Figure 6 of Loab Hammoud’s study reproduces the illustrated page, which identifies Yahya in the top row, at centre, alongside Mari Akkawi and other visiting artists.",
@@ -198,6 +216,11 @@ window.baseItems = [
     ],
     "source": "https://doi.org/10.1080/0377919X.2024.2393046",
     "more": [
+      [
+        "Publisher’s image of figure 6",
+        "صورة الشكل ٦ لدى الناشر",
+        "https://www.tandfonline.com/cms/asset/43a05f85-50fd-486c-96bf-dce6cc7fb983/rpal_a_2393046_f0006_c.jpg"
+      ],
       [
         "Author’s copy",
         "نسخة الباحث",
@@ -208,10 +231,11 @@ window.baseItems = [
   {
     "id": "nazek",
     "kind": "document",
-    "art": "type",
-    "cover": [
-      "Al-Hayat al-Musiqiyya",
-      "الحياة الموسيقية"
+    "image": "nazek-yahya-saudi-p94.jpg",
+    "download": "nazek-yahya-saudi-pp94-104.pdf",
+    "imageAlt": [
+      "Opening page of Hussein Nazek’s profile of Yahya Saudi in Al-Hayat al-Musiqiyya",
+      "صفحة افتتاح مقالة حسين نازك عن يحيى السعودي في مجلة الحياة الموسيقية"
     ],
     "title": [
       "Hussein Nazek remembers",
@@ -222,8 +246,8 @@ window.baseItems = [
       "٢٠٠٧ · ذكريات"
     ],
     "credit": [
-      "Hussein Nazek · Al-Hayat al-Musiqiyya, pp. 94–104",
-      "حسين نازك · الحياة الموسيقية، ص ٩٤–١٠٤"
+      "Hussein Nazek · Al-Hayat al-Musiqiyya, issue 44, pp. 94–104 · Arabic Music Library",
+      "حسين نازك · الحياة الموسيقية، العدد ٤٤، ص ٩٤–١٠٤ · مكتبة الموسيقى العربية"
     ],
     "text": [
       "Nazek remembers meeting his father’s friend in Amman and spending an afternoon answering the older musician’s questions about music. The profile includes a list of 22 works and notation for two muwashshahat.",
@@ -235,6 +259,7 @@ window.baseItems = [
     "id": "amar-portrait",
     "kind": "photo",
     "image": "amar-yahya-al-saudi.jpg",
+    "download": "amar-yahya-al-saudi.jpg",
     "art": "type",
     "cover": [
       "AMAR",

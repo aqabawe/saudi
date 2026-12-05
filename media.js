@@ -374,6 +374,29 @@ window.mediaData = [
     "sourceCredit": "Ramzi Aburedwan"
   },
   {
+    "id": "anshidi-ya-saba-maqamworld",
+    "kind": "recording",
+    "role": "composition",
+    "title": [
+      "Anshidi Ya Saba · MaqamWorld excerpt",
+      "أنشدي يا صبا · مقتطف من مقام وورلد"
+    ],
+    "date": [
+      "Listening excerpt · 1 min 24 sec",
+      "مقتطف صوتي · دقيقة و٢٤ ثانية"
+    ],
+    "credit": [
+      "Palestinian National Arabic Orchestra · directed by Ramzi Abu Radwan · MaqamWorld",
+      "الأوركسترا الوطنية الفلسطينية للموسيقى العربية · بقيادة رمزي أبو رضوان · مقام وورلد"
+    ],
+    "text": [
+      "MaqamWorld uses this performance of Yahya Saudi’s muwashshah as a listening example for maqam Bastanikar.",
+      "يقدّم موقع مقام وورلد هذا الأداء لموشّح يحيى السعودي مثالاً للاستماع إلى مقام البستنكار."
+    ],
+    "source": "https://www.maqamworld.com/en/maqam/bastanikar.php",
+    "mediaFile": "anshidi-ya-saba-maqamworld.mp3"
+  },
+  {
     "id": "baghdad",
     "kind": "recording",
     "role": "composition",
