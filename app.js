@@ -502,19 +502,14 @@ function press() {
       "ترد المقتطفات العربية كما تظهر في نصّ البحث وقد تتضمن أخطاء في القراءة الآلية. افتح الرابط للاطّلاع على صورة الصحيفة.",
     ) + '</p><div class="press-notes">' +
     '<h2>' + tr("Details still unclear", "تفاصيل ما زالت غير واضحة") + '</h2>' +
-    '<ul><li>' + tr(
+    '<p>' + tr(
       "These schedule entries give Yahya’s name and time slot. The programme and his role remain unclear.",
       "تذكر هذه الجداول اسم يحيى وموعد ظهوره. ويظلّ البرنامج ودوره فيه غير واضحين.",
     ) + ' ' + pressUnspecified.map(([paper, date, section]) => external(
       pressSource(paper, date, section),
       dateFormat.format(new Date(date)),
     )).join(' · ') +
-    '</li><li>' + tr(
-      "The Saudi family and Hussein Nazek’s catalogue credit Ashwaq al-Hijaz to Yahya Saudi. The printed 1939 Jaffa programme credits Saudi as singer and Yahya al-Lababidi as composer. An April 1936 correction shows that Mer’aat al-Sharq had mixed up the two names in an earlier singing credit.",
-      "تنسب عائلة السعودي وفهرس حسين نازك تلحين «أشواق الحجاز» إلى يحيى السعودي. ويذكر برنامج حفلة يافا المطبوع سنة ١٩٣٩ السعودي مغنّياً ويحيى اللبابيدي ملحّناً. ويُظهر تصويب نشرته «مرآة الشرق» في نيسان ١٩٣٦ أن الصحيفة خلطت بين الاسمين في خبر سابق عن الغناء.",
-    ) + ' ' + external(pressSource("difaa", "1939-12-29", "14"), tr("Jaffa programme", "برنامج حفلة يافا")) +
-    ' · <a href="' + route("collection", { item: "meraat-1936" }) + '">' + tr("1936 correction", "تصويب ١٩٣٦") + '</a>' +
-    '</li></ul></div><div id="press-index">' + index + '</div>' +
+    '</p></div><div id="press-index">' + index + '</div>' +
     '<p class="annotation">' + external(
       "https://jrayed.org/en/newspapers/terms-of-use",
       tr(

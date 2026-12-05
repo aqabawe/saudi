@@ -877,9 +877,6 @@ header {
 .press-notes h2 {
   font-size: 22px;
 }
-.press-notes li + li {
-  margin-block-start: 8px;
-}
 .source-row {
   display: grid;
   grid-template-columns: 25% 1fr;

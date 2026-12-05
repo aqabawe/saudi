@@ -122,12 +122,12 @@ window.mediaData = [
       "نُشر سنة ٢٠٢٠ · ٩ دقائق و٥٦ ثانية"
     ],
     "credit": [
-      "Yahya Saudi · Voice and attributed composition · Words by Ibrahim Tuqan",
-      "غناء يحيى السعودي · التلحين منسوب إليه · كلمات إبراهيم طوقان"
+      "Music and vocals by Yahya Saudi · Words by Ibrahim Tuqan",
+      "ألحان وغناء يحيى السعودي · كلمات إبراهيم طوقان"
     ],
     "text": [
-      "Yahya Saudi sings Ibrahim Tuqan’s poem Ashwaq al-Hijaz. His family, Hussein Nazek’s catalogue and the uploader, Baraa Alsayed, credit Saudi with its composition. Printed programmes from 1939 and 1944 give Yahya al-Lababidi as composer and Saudi as singer. The date of this recording is unknown.",
-      "يغنّي يحيى السعودي قصيدة إبراهيم طوقان «أشواق الحجاز». وتنسب عائلته التلحين إليه، وكذلك فهرس حسين نازك وناشر التسجيل براء السيّد. وتذكر برامج منشورة في سنتي ١٩٣٩ و١٩٤٤ يحيى اللبابيدي ملحّناً والسعودي مغنّياً. وتاريخ هذا التسجيل غير معلوم."
+      "Yahya Saudi sings his setting of Ibrahim Tuqan’s poem Ashwaq al-Hijaz. Hussein Nazek lists it among Saudi’s compositions, and oud player Baraa Alsayed shared this recording. Its recording date is unknown.",
+      "يغنّي يحيى السعودي «أشواق الحجاز» من ألحانه وكلمات إبراهيم طوقان. أدرج حسين نازك العمل في فهرس ألحان السعودي، ونشر عازف العود براء السيّد هذا التسجيل. وتاريخ تسجيله غير معلوم."
     ],
     "source": "https://www.youtube.com/watch?v=YA0SZCQUF3s",
     "video": "YA0SZCQUF3s",
@@ -135,8 +135,7 @@ window.mediaData = [
     "mediaFile": "bilad-al-hijaz.mp4",
     "sourceCredit": "baraa alsayed",
     "more": [
-      ["Hussein Nazek’s catalogue, p. 99", "فهرس حسين نازك، ص ٩٩", "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99"],
-      ["1944 broadcast listing", "جدول الإذاعة سنة ١٩٤٤", "https://www.nli.org.il/ar/newspapers/difaa/1944/05/26/01/article/50/"]
+      ["Hussein Nazek’s catalogue, p. 99", "فهرس حسين نازك، ص ٩٩", "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99"]
     ]
   },
   {

@@ -226,6 +226,22 @@ window.worksData = [
         "sources": ["https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/", "https://www.nli.org.il/ar/newspapers/falastin/1944/02/26/01/article/20.1/"]
       },
       {
+        "title": [
+          "Ashwaq al-Hijaz",
+          "أشواق الحجاز (بلاد الحجاز)"
+        ],
+        "detail": [
+          "Music and vocals by Yahya Saudi, with words by Ibrahim Tuqan. Hussein Nazek lists the piece among Saudi’s compositions. Filastin reported that Saudi sang it at Al-Hamra Cinema in Jaffa on 29 December 1939.",
+          "ألحان وغناء يحيى السعودي، وكلمات إبراهيم طوقان. أدرج حسين نازك العمل في فهرس ألحان السعودي. وذكرت «فلسطين» أن السعودي غنّاه في سينما الحمراء بيافا في ٢٩ كانون الأول ١٩٣٩."
+        ],
+        "sources": [
+          "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99",
+          "https://www.nli.org.il/ar/newspapers/falastin/1939/12/30/01/article/45/",
+          "https://www.youtube.com/watch?v=YA0SZCQUF3s"
+        ],
+        "video": "YA0SZCQUF3s"
+      },
+      {
         "title": ["Saqr Quraysh", "صقر قريش"],
         "detail": [
           "In June 1941 a radio listing announced an initial performance of this piece about Abd al-Rahman al-Dakhil, with music by Yahya and singing by Fahd Najjar.",
@@ -646,25 +662,6 @@ window.worksData = [
           "https://www.youtube.com/watch?v=ziVdVMWdqM4"
         ],
         "video": "ziVdVMWdqM4"
-      },
-      {
-        "title": [
-          "Ashwaq al-Hijaz",
-          "أشواق الحجاز (بلاد الحجاز)"
-        ],
-        "detail": [
-          "Yahya Saudi sings Ibrahim Tuqan’s poem. The Saudi family and Hussein Nazek’s catalogue credit the composition to Saudi, as does the uploader of the surviving recording. Filastin reported that Saudi sang it at Al-Hamra Cinema in 1939. The Al-Difa‘ concert programme and a 1944 radio listing print Yahya al-Lababidi as composer and Saudi as singer.",
-          "يغنّي يحيى السعودي قصيدة إبراهيم طوقان. وتنسب عائلة السعودي التلحين إليه، كما يورده حسين نازك في فهرس ألحانه وينسب إليه ناشر التسجيل المتداول اللحن. وذكرت «فلسطين» أن السعودي غنّاه في سينما الحمراء سنة ١٩٣٩. ويَرِد اسم يحيى اللبابيدي ملحّناً والسعودي مغنّياً في برنامج الحفلة الذي نشرته «الدفاع» وفي جدول إذاعي من سنة ١٩٤٤."
-        ],
-        "sources": [
-          "https://arabicmusicallibrary.com/Library%20Books/music_life_magazine.pdf#page=99",
-          "https://www.nli.org.il/ar/newspapers/falastin/1939/12/30/01/article/45/",
-          "https://www.nli.org.il/ar/newspapers/difaa/1939/12/29/01/article/14/",
-          "https://www.nli.org.il/ar/newspapers/difaa/1944/05/26/01/article/50/",
-          "https://thaqafat.com/2023/06/106648",
-          "https://www.youtube.com/watch?v=YA0SZCQUF3s"
-        ],
-        "video": "YA0SZCQUF3s"
       },
       {
         "title": [
