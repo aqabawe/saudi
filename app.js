@@ -645,6 +645,12 @@ function renderItem(dlg, x) {
     '</p><p class="annotation">' +
     esc(t(x.text)) +
     '</p><div class="buttons">' +
+    (x.download
+      ? '<a class="btn" href="' + asset(x.download) + '" download>' +
+        icon("down") +
+        tr("Download full scan", "نزّل النسخة المرقمنة كاملة") +
+        "</a>"
+      : "") +
     external(x.source, sourceLabel, "btn ghost") +
     "</div>" +
     (x.more

@@ -3,6 +3,7 @@ window.baseItems = [
     "id": "radio-ensemble",
     "kind": "photo",
     "image": "ensemble.jpg",
+    "download": "loc-matpc-14326.jpg",
     "title": [
       "The Jerusalem radio ensemble",
       "فرقة إذاعة القدس"
@@ -12,8 +13,8 @@ window.baseItems = [
       "١٩٣٦–١٩٤٦"
     ],
     "credit": [
-      "Matson Photo Service · Library of Congress",
-      "وكالة ماتسون للتصوير · مكتبة الكونغرس"
+      "Matson Photo Service · Library of Congress, Prints & Photographs Division",
+      "وكالة ماتسون للتصوير · مكتبة الكونغرس، قسم المطبوعات والصور الفوتوغرافية"
     ],
     "text": [
       "Yahya sits at the far left, his oud resting upright beside him. The Library of Congress identifies the players in this Jerusalem studio photograph. Among them are Ibrahim Abdel-Al on qanun, Arteen Santurji on santur and Tawfiq Jawhariyya on flute. The microphone hangs above them.",
@@ -86,6 +87,7 @@ window.baseItems = [
     "id": "jundi-portrait",
     "kind": "photo",
     "image": "portrait.jpg",
+    "download": "al-jundi-volume-1-page-290.jpg",
     "title": [
       "A portrait published in his lifetime",
       "صورة منشورة في حياته"
@@ -95,8 +97,8 @@ window.baseItems = [
       "نُشرت عام ١٩٥٤"
     ],
     "credit": [
-      "Adham al-Jundi · A‘lam al-adab wa-l-fann, p. 290",
-      "أدهم آل الجندي · أعلام الأدب والفن، ص ٢٩٠"
+      "Adham al-Jundi · A‘lam al-adab wa-l-fann, vol. 1, p. 290 · Columbia University Libraries / Arabic Collections Online",
+      "أدهم آل الجندي · أعلام الأدب والفن، ج ١، ص ٢٩٠ · مكتبات جامعة كولومبيا / المجموعات العربية على الإنترنت"
     ],
     "text": [
       "The portrait appears alongside the entry for Yahya Saudi in the first volume of Adham al-Jundi’s biographical collection. The book was published while Saudi was working in Damascus. Columbia University Libraries’ copy is digitised by Arabic Collections Online.",
@@ -259,6 +261,7 @@ window.baseItems = [
     "id": "radio-opening",
     "kind": "photo",
     "image": "radio-opening.jpg",
+    "download": "loc-matpc-16770.jpg",
     "title": [
       "Opening day in Ramallah",
       "يوم الافتتاح في رام الله"
@@ -268,19 +271,21 @@ window.baseItems = [
       "٣٠ آذار ١٩٣٦ · من تاريخ الإذاعة"
     ],
     "credit": [
-      "Matson Collection · Library of Congress",
-      "مجموعة ماتسون · مكتبة الكونغرس"
+      "American Colony (Jerusalem), Photo Department · Library of Congress, Prints & Photographs Division",
+      "قسم التصوير في المستعمرة الأمريكية في القدس · مكتبة الكونغرس، قسم المطبوعات والصور الفوتوغرافية"
     ],
     "text": [
       "A crowd gathers in Ramallah for the opening of the Palestine Broadcasting Service, the station whose Arabic ensemble Saudi would lead in Jerusalem. This photograph documents the occasion.",
       "جمهور احتشد في رام الله لافتتاح دار الإذاعة الفلسطينية التي تولّى السعودي قيادة فرقتها الموسيقية الشرقية في القدس. توثّق هذه اللقطة مناسبة الافتتاح."
     ],
-    "source": "https://www.loc.gov/item/2019707548/"
+    "source": "https://www.loc.gov/item/2019707548/",
+    "ref": "LC-DIG-matpc-16770"
   },
   {
     "id": "oud-studio",
     "kind": "photo",
     "image": "solo.jpg",
+    "download": "loc-matpc-14320.jpg",
     "title": [
       "An oud at the studio microphone",
       "عود أمام ميكروفون الاستوديو"
@@ -290,8 +295,8 @@ window.baseItems = [
       "١٩٣٦–١٩٤٦"
     ],
     "credit": [
-      "Matson Photo Service · Library of Congress",
-      "وكالة ماتسون للتصوير · مكتبة الكونغرس"
+      "Matson Photo Service · Library of Congress, Prints & Photographs Division",
+      "وكالة ماتسون للتصوير · مكتبة الكونغرس، قسم المطبوعات والصور الفوتوغرافية"
     ],
     "text": [
       "This photograph illustrates the Qattan Foundation’s radio biography of Saudi. The Library of Congress catalogues the negative as a Jerusalem radio studio photograph without naming the player.",
@@ -311,6 +316,7 @@ window.baseItems = [
     "id": "jundi-page",
     "kind": "document",
     "image": "biography-page.jpg",
+    "download": "al-jundi-volume-1-page-290.jpg",
     "title": [
       "A biography printed in Damascus",
       "ترجمة طُبعت في دمشق"
@@ -320,8 +326,8 @@ window.baseItems = [
       "١٩٥٤ · الجزء الأول، ص ٢٩٠"
     ],
     "credit": [
-      "Adham al-Jundi · A‘lam al-adab wa-l-fann, p. 290",
-      "أدهم آل الجندي · أعلام الأدب والفن، ص ٢٩٠"
+      "Adham al-Jundi · A‘lam al-adab wa-l-fann, vol. 1, p. 290 · Columbia University Libraries / Arabic Collections Online",
+      "أدهم آل الجندي · أعلام الأدب والفن، ج ١، ص ٢٩٠ · مكتبات جامعة كولومبيا / المجموعات العربية على الإنترنت"
     ],
     "text": [
       "Al-Jundi devoted an entry to Saudi while the musician was still alive. Beginning on page 290, it traces his schooldays, his study of notation and his years leading the radio ensemble. The original book continues beyond this opening page.",
