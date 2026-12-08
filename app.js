@@ -762,6 +762,9 @@ function renderItem(dlg, x) {
       ? '<a class="btn" href="' + mediaURL + '" download>' +
         icon("down") + tr("Download recording", "نزّل التسجيل") + "</a>"
       : "") +
+    (x.videoFile
+      ? external(asset("media", x.videoFile), tr("Watch full video", "شاهد الفيديو كاملاً"), "btn ghost")
+      : "") +
     (x.download
       ? '<a class="btn" href="' + asset(x.download) + '" download>' +
         icon("down") +

@@ -472,8 +472,8 @@ window.mediaData = [
       "مقتطفات من أثير «هنا القدس»"
     ],
     "text": [
-      "The uploader identifies the closing vocal excerpt as Saudi singing Ya Shadi al-Alhan. Different dates accompany circulating copies, and the original programme log has yet to be identified. The Arab Encyclopedia separately documents that he sang this title for Damascus Radio.",
-      "ينسب ناشر المقطع الغناء في ختامه إلى السعودي في «يا شادي الألحان». تختلف تواريخ النسخ المتداولة ولم يتسنّ تحديد سجلّ البثّ الأصلي. وتوثّق الموسوعة العربية، بصورة مستقلة، غناءه لهذا الموشّح في إذاعة دمشق."
+      "The uploader identifies the closing vocal excerpt as Saudi singing Ya Shadi al-Alhan. Different dates accompany circulating copies, and the original programme log has yet to be identified. The Arab Encyclopedia separately documents that he sang this title for Damascus Radio. The audio copy skips 21.5 seconds of silence at the start of the video.",
+      "ينسب ناشر المقطع الغناء في ختامه إلى السعودي في «يا شادي الألحان». تختلف تواريخ النسخ المتداولة ولم يتسنّ تحديد سجلّ البثّ الأصلي. وتوثّق الموسوعة العربية، بصورة مستقلة، غناءه لهذا الموشّح في إذاعة دمشق. تتجاوز النسخة الصوتية ٢١٫٥ ثانية من الصمت في بداية الفيديو."
     ],
     "source": "https://www.youtube.com/watch?v=YS_12zph9U4",
     "video": "YS_12zph9U4",
@@ -485,7 +485,8 @@ window.mediaData = [
       ]
     ],
     "image": "video-YS_12zph9U4.jpg",
-    "mediaFile": "ya-shadi-excerpt.mp4",
+    "mediaFile": "ya-shadi-excerpt.mp3",
+    "videoFile": "ya-shadi-excerpt.mp4",
     "sourceCredit": "Tuberupdate"
   }
 ];

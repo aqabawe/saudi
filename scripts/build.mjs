@@ -65,14 +65,15 @@ for (const script of scripts) {
 }
 const { esc, pagePath, renderDocument } = runInContext("({ esc, pagePath, renderDocument })", context);
 
-for (const { mediaFile } of context.window.mediaData) {
-  if (!mediaFile) continue;
-  if (!/^[a-z0-9-]+\.(mp3|mp4)$/.test(mediaFile)) {
-    throw new Error(`Invalid media filename: ${mediaFile}`);
-  }
-  const file = await stat(join(root, "assets", "media", mediaFile));
-  if (!file.isFile() || file.size === 0 || file.size > 100 * 1024 * 1024) {
-    throw new Error(`Media must be a nonempty file of at most 100 MiB: ${mediaFile}`);
+for (const { mediaFile, videoFile } of context.window.mediaData) {
+  for (const filename of [mediaFile, videoFile].filter(Boolean)) {
+    if (!/^[a-z0-9-]+\.(mp3|mp4)$/.test(filename)) {
+      throw new Error(`Invalid media filename: ${filename}`);
+    }
+    const file = await stat(join(root, "assets", "media", filename));
+    if (!file.isFile() || file.size === 0 || file.size > 100 * 1024 * 1024) {
+      throw new Error(`Media must be a nonempty file of at most 100 MiB: ${filename}`);
+    }
   }
 }
 
