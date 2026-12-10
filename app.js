@@ -168,9 +168,9 @@ function footer() {
       "Palestinian music history · Jerusalem & Damascus",
       "من تاريخ الموسيقى الفلسطينية · القدس ودمشق",
     ) +
-    '</small><a href="' + route("sources") + '" class="link">' +
+    '</small><div class="foot-links"><a href="' + route("sources") + '" class="link">' +
     tr("Sources & credits", "المصادر وحقوق الصور") +
-    "</a></div>"
+    '</a><a class="link" href="mailto:admin@saudis.family" dir="ltr">admin@saudis.family</a></div></div>'
   );
 }
 function stamp() {

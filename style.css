@@ -1025,6 +1025,12 @@ footer {
   font-size: 13px;
   color: var(--muted);
 }
+.foot-links {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 5px;
+}
 .sr-only {
   position: absolute;
   width: 1px;
