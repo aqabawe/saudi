@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -5,6 +6,10 @@ import { createContext, runInContext } from "node:vm";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const origin = `https://${(await readFile(join(root, "CNAME"), "utf8")).trim()}`;
+const stylesheetVersion = createHash("sha256")
+  .update(await readFile(join(root, "style.css")))
+  .digest("hex")
+  .slice(0, 12);
 const languages = ["en", "ar"];
 const siteName = ["Yahya Saudi Archive", "أرشيف يحيى السعودي"];
 const personName = ["Yahya As‘ad Saudi", "يحيى أسعد السعودي"];
@@ -157,7 +162,7 @@ ${alternateLinks.join("\n")}
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="${relative}assets/rosette.svg" type="image/svg+xml">
     <link rel="preload" href="${relative}assets/${language === "ar" ? "amiri" : "serif"}.woff" as="font" type="font/woff" crossorigin>
-    <link rel="stylesheet" href="${relative}style.css">
+    <link rel="stylesheet" href="${relative}style.css?v=${stylesheetVersion}">
     <noscript><style>
       @media (max-width: 780px) {
         .head { flex-wrap: wrap; }
